@@ -1,0 +1,2173 @@
+{
+  "siteUrl": "https://junsaay.github.io/portfolio",
+  "profile": {
+    "nameKo": "김준서",
+    "nameEn": "KIM JUNSEO",
+    "email": "gimgoonim@naver.com",
+    "phone": "010-8989-6222",
+    "phoneTel": "+821089896222",
+    "address": "55, Yangcheon-ro 55-gil, Gangseo-gu, Seoul, Republic of Korea",
+    "portrait": {
+      "webp": "assets/images/portrait.webp",
+      "fallback": "assets/images/portrait.jpg",
+      "width": 1280,
+      "height": 1920
+    },
+    "introVideo": {
+      "youtube": "LQK70SGCFaw",
+      "heading": "Branding Intro",
+      "availability": "ok"
+    }
+  },
+  "hero": {
+    "eyebrow": "Motion · Video · 14 years",
+    "lines": [
+      "안녕하세요.",
+      "14년간 동적인 것을 제작해 온",
+      "김준서입니다."
+    ],
+    "emphasis": "동적인 것",
+    "quote": "당장 필요한 때에, 꼭 필요한 곳에, 필요한 존재",
+    "quoteNote": "제 가치가 더해지면 더 빛날 수 있는 곳에 사용되었으면 합니다.",
+    "domains": [
+      "뉴미디어",
+      "뮤직비디오",
+      "교육",
+      "강연",
+      "홍보",
+      "인테리어",
+      "카라이프",
+      "게임",
+      "라이브"
+    ]
+  },
+  "traitsLead": "안녕하세요,",
+  "traits": [
+    "사소한 곳에서 아이디어를 많이 얻고",
+    "공상하는 것을 좋아하고",
+    "큰 그림을 중요시 여기고",
+    "성취욕이 강하고",
+    "이해를 중시하고",
+    "존중을 중시하고",
+    "배려를 중시하고",
+    "자전거를 탔고",
+    "게임 대회도 나가 보았고",
+    "Sheer Driving Pleasure!",
+    "손재주를 필요로 하는 모든 것을 좋아하고",
+    "한때는 수학을 매우 잘했고",
+    "문화생활에 돈과 시간을 아끼지 않고",
+    "부끄럼을 타지 않고",
+    "인터넷 방송도 해봤고",
+    "TV에 나온 적도 있고",
+    "IT 기기를 좋아하고",
+    "직구도 잘하고",
+    "컴퓨터도 잘 다루고",
+    "사람을 너~무 좋아하는"
+  ],
+  "traitsEnd": "김준서입니다.",
+  "essays": [
+    {
+      "id": "forest",
+      "title": "나무보다 숲을 보다",
+      "paragraphs": [
+        "뉴미디어 콘텐츠, 뮤직비디오, 교육, 강연, 홍보, 인테리어, 카라이프, 게임, 라이브 콘텐츠까지. 저는 다양한 분야의 콘텐츠를 경험해 왔습니다.",
+        "누군가는 이것을 두고 한 분야에 대한 깊이가 부족하다고 말할 수도 있습니다. 틀린 말은 아닙니다. 한 분야만 파고든 전문가에 비하면 저는 더 넓은 길을 걸어왔습니다.",
+        "하지만 다양한 분야를 경험하며 얻은 것은 단순한 경력의 개수가 아니었습니다. 기획자와 디자이너, 촬영감독과 편집자, 마케터와 클라이언트가 어떤 생각으로 움직이는지 이해하게 되었고, 각 분야를 연결하며 프로젝트 전체를 바라보는 시야를 갖게 되었습니다.",
+        "저는 나무 한 그루를 키우는 것도 중요하지만, 숲 전체를 이해하고 조성할 수 있는 능력 역시 중요하다고 생각합니다. 그래서 지금도 새로운 분야를 만나는 것을 두려워하지 않습니다. 모든 경험은 결국 더 넓은 숲을 만드는 자양분이 된다고 믿기 때문입니다."
+      ]
+    },
+    {
+      "id": "experience",
+      "title": "기술은 살 수 있지만, 경험은 살 수 없습니다",
+      "paragraphs": [
+        "제가 일을 배우던 시절에는 선배와 선임의 등을 보며 배웠습니다. 어깨너머로 보고, 실수하며 혼나고, 현장에서 부딪히며 익히는 것이 당연했습니다.",
+        "지금은 다릅니다. 유튜브와 온라인 강의, 수많은 커뮤니티와 AI까지. 누구나 원하는 기술을 쉽게 접할 수 있고, 과거보다 훨씬 짧은 시간 안에 습득할 수 있는 시대가 되었습니다. 좋은 일입니다.",
+        "하지만 기술을 아는 것과 기술을 활용하는 것은 다른 이야기라고 생각합니다. 예상치 못한 문제를 해결하는 능력, 현장에서 순간적으로 판단하는 임기응변, 사람과 사람 사이에서 만들어지는 신뢰와 관계. 이런 것들은 매뉴얼로 배울 수 없습니다. 오랜 시간 수많은 상황을 경험하고, 실패와 성공을 반복하며 얻어지는 것들입니다.",
+        "기술은 돈으로 살 수 있습니다. 하지만 경험은 시간과 노력으로만 얻을 수 있습니다."
+      ]
+    },
+    {
+      "id": "template",
+      "title": "반복을 자동화하는 방법",
+      "kicker": "FCP X & MOTION",
+      "paragraphs": [
+        "템플릿을 만들어 보셨나요? 템플릿의 가장 큰 목적은 더 빠르고 효율적으로 작업하기 위함입니다. 하지만 제가 템플릿을 만들기 시작한 이유는 단순히 편집 시간을 줄이기 위해서만은 아니었습니다.",
+        "Final Cut Pro를 사용하던 시절, Adobe 계열에는 수많은 템플릿이 존재했지만 FCP X와 Motion은 상황이 달랐습니다. 국내 자료는 거의 찾기 어려웠고, Motion 관련 문의를 보내면 Apple 본사에서 영어로 답변이 올 정도였습니다. 필요한 것이 없으면 직접 만들어야 했습니다.",
+        "그 과정에서 단순히 효과 하나를 구현하는 것이 아니라, 사용자는 어떤 순서로 조작하는지, 어떤 기능이 직관적인지, 어떤 구조가 가장 빠른지 고민하게 되었습니다.",
+        "템플릿을 만든다는 것은 결국 작업 프로세스를 설계하는 일이라고 생각합니다. 편집 시간을 단축하는 것은 결과일 뿐입니다. 그보다 더 중요한 것은 반복되는 작업을 정리하고, 복잡한 과정을 단순하게 만들고, 누구나 쉽게 사용할 수 있는 형태로 구조화하는 능력입니다.",
+        "저는 그 과정 자체를 즐깁니다."
+      ]
+    },
+    {
+      "id": "change",
+      "title": "변화는 늘 일상이었습니다",
+      "paragraphs": [
+        "뉴미디어 콘텐츠를 시작한 이후, 짧은 시간 동안 수많은 변화를 경험했습니다. 플랫폼은 끊임없이 바뀌고, 트렌드는 빠르게 생성되고 사라집니다. 어제의 정답이 오늘의 정답이 아닐 때도 많고, 익숙했던 방식이 더 이상 통하지 않는 경우도 있습니다.",
+        "그 과정 속에서 저는 변화 자체를 특별한 상황이 아닌, 업무의 일부로 받아들이게 되었습니다. 새로운 환경과 업무 방식에 빠르게 적응하는 능력은 불필요한 혼란과 피로를 줄이고, 변화 속에서도 꾸준히 결과를 만들어 내는 힘이라고 생각합니다.",
+        "그래서 저는 변화에 대응하기보다, 변화와 함께 일하는 사람에 가깝습니다."
+      ]
+    },
+    {
+      "id": "quit",
+      "title": "‘도저히 못하겠습니다’",
+      "paragraphs": [
+        "제가 첫 직장을 그만두며 했던 말입니다. 그 이후로는 단 한 번도 ‘못하겠다’는 말을 하지 않았습니다.",
+        "‘네가 나가서 뭘 할 수 있겠냐’는 말에는 보란 듯이 PD가 되었고, ‘이건 안 해보셨을 텐데요’라는 말에는 보란 듯이 결과로 증명했습니다.",
+        "돌이켜보면 저는 특별히 대단한 사람이 아니었습니다. 다만 한 가지는 분명했습니다. 어렵고 힘들 수는 있어도, 포기하지는 않는다는 것.",
+        "그래서 지금도 생각합니다. 어렵고 힘들 뿐이지, 나는 반드시 해냅니다."
+      ]
+    },
+    {
+      "id": "value",
+      "title": "‘가치 있는 사람이 되어라’",
+      "paragraphs": [
+        "‘가치’라는 단어의 의미를 어렴풋이 알기 시작했을 무렵, 제가 가장 존경하는 분께 들었던 말씀입니다. 지금도 제가 가장 멋있다고 생각하는 가치관입니다.",
+        "“너는 어디에나 속하게 될 것이다. 그리고 그 어디에 속하든, 가치 있는 사람이 되어야 한단다. 그래야 항상 사랑받고, 항상 인정받을 수 있단다.”",
+        "아버지 말씀."
+      ]
+    },
+    {
+      "id": "remote",
+      "title": "리모컨의 버튼을 다 눌러보던 5살",
+      "paragraphs": [
+        "다섯 살 아이의 눈에는 TV 리모컨도 결코 단순한 물건이 아니었습니다. 저는 밤새도록 모든 버튼을 눌러 보며 “이 버튼은 왜 있는 걸까?”, “누르면 무엇이 달라질까?”를 확인하곤 했습니다.",
+        "그 습관은 지금도 크게 달라지지 않았습니다. 편집 툴을 처음 배울 때는 모든 기능을 눌러 봤고, 모든 효과를 적용해 봤습니다. 카메라를 처음 만졌을 때는 모든 메뉴를 들어가 봤고, 장비를 받으면 가능한 모든 기능을 직접 시연해 봤습니다.",
+        "남들이 자주 쓰는 기능을 익히는 것보다, 그 도구가 가진 가능성의 범위를 먼저 알고 싶었습니다. 그래서 저는 모든 기능을 직접 확인하고, 모든 한계를 경험해 본 뒤에야 ‘이제 이 도구를 제대로 활용할 수 있겠다’라고 생각합니다.",
+        "기계는 언제든 리셋할 수 있습니다. 그래서 저는 망가질까 두려워하기보다, 끝까지 눌러 보고, 끝까지 이해해 보는 쪽을 선택했습니다. 기계는 언제든 리셋이 되니까."
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1993",
+      "items": [
+        "MBC 폭풍의 계절 세트장에 방문하여 도지원 씨의 싸인을 받다."
+      ]
+    },
+    {
+      "year": "1997",
+      "items": [
+        "크리스마스 방송을 가시던 아버지의 촬영장에 따라가다."
+      ]
+    },
+    {
+      "year": "2000",
+      "items": [
+        "출근하시다 무릎을 다치신 아버지를 대신하여 방송을 마무리하다."
+      ]
+    },
+    {
+      "year": "2002",
+      "items": [
+        "생에 첫 디지털카메라를 갖다. SONY DSC-U10.",
+        "수능이 끝나고 친구들과 2002년 제16대 대통령 선거 방송 알바를 하다."
+      ]
+    },
+    {
+      "year": "2003",
+      "items": [
+        "KBS 1월 1일 새해 뉴스를 위해 지리산에 오르다.",
+        "생에 처음으로 청와대 춘추관에 가보다. (뉴스)"
+      ]
+    },
+    {
+      "year": "2004",
+      "items": [
+        "대학 진학 후 두 번째 디지털카메라를 갖고 사진 동아리 활동을 하다. SONY DSC-V1.",
+        "군 입대를 앞두고 KBS 불멸의 이순신 보조출연을 하다. 수군 3번.",
+        "정보과장님과 훈련계획 PPT에 영상과 파워포인트 애니메이션을 넣다.",
+        "전역 후 복학하기 전까지 아버지의 방송일을 돕다."
+      ]
+    },
+    {
+      "year": "2005",
+      "items": [
+        "생에 처음으로 청와대 본관에 가보다. (뉴스)"
+      ]
+    },
+    {
+      "year": "2007",
+      "items": [
+        "졸업을 앞두고 로이터에 원서를 넣었으나 실패를 맛보았다."
+      ]
+    },
+    {
+      "year": "2008",
+      "mark": "시즌 1",
+      "items": [
+        "예능 PD를 꿈꾸며 예능 프로덕션에 조연출로 입사하였다. ‘마음은 이미 PD가 된 것만 같았다.’",
+        "생에 처음 ‘도저히 못하겠다’고 하였다."
+      ]
+    },
+    {
+      "year": "2009",
+      "items": [
+        "vDSLR의 시작. Canon 5D Mark II를 구입하다."
+      ]
+    },
+    {
+      "year": "2010",
+      "items": [
+        "서울시와 일본의 합작 영상에 PD로서 첫 작품을 맡았다.",
+        "1년 동안 총 8부작의 첫 작품을 마무리하였다.",
+        "힙합 크루 ‘프리스타일 타운’의 아트디렉터로 합류하다."
+      ]
+    },
+    {
+      "year": "2011",
+      "items": [
+        "LOEN TV(현 1theK)와 엔터테인먼트 콘텐츠를 함께하다.",
+        "생에 첫 뮤직비디오를 제작하다."
+      ]
+    },
+    {
+      "year": "2012",
+      "items": [
+        "MLB 영상 콘테스트에 대상을 수상하다.",
+        "필리핀과 중국에서 뮤직비디오를 제작하다.",
+        "29초 영화제에 출품하여 최우수상을 수상하다."
+      ]
+    },
+    {
+      "year": "2013",
+      "items": [
+        "충주시와 함께 국악단 × 택견 전수관의 콘텐츠를 제작하다.",
+        "인도 지사에 파견되어 40여 일 동안 현지 직원에게 촬영과 편집을 교육하다.",
+        "스튜디오 부조종실과 지미집을 운용하다. 그리고 첫 직함을 얻다. [대리]"
+      ]
+    },
+    {
+      "year": "2015",
+      "mark": "시즌 2",
+      "items": [
+        "인생의 전환점인 뉴미디어 콘텐츠를 시작하다.",
+        "직접 만든 템플릿으로 콘텐츠를 제작하기 시작하다."
+      ]
+    },
+    {
+      "year": "2016",
+      "items": [
+        "이두희 님의 인터뷰 영상이 100만 조회수를 넘다.",
+        "나이키와 콘텐츠를 협업하다.",
+        "중앙선거관리위원회와 투표 독려 캠페인을 함께하다."
+      ]
+    },
+    {
+      "year": "2017",
+      "items": [
+        "나이키와 두 번째 콘텐츠를 협업하다.",
+        "홍콩에서 홍콩의 셀럽들과 글로벌 인터뷰 콘텐츠를 제작하다.",
+        "첫 강연 콘텐츠를 제작하다. 무려 내가 만든 공간에서.",
+        "첫 게임 콘텐츠 제작에 참여하다."
+      ]
+    },
+    {
+      "year": "2018",
+      "items": [
+        "다큐멘터리에 최초로 DI(Digital Intermediate) 작업을 진행하다.",
+        "Twitch TV 플랫폼에서 방송을 시작하다. 1달 만에 포기하다.",
+        "EXIT 한 회사의 대표직을 임시로 맡다.",
+        "사내이사 직함을 내려놓고 원래의 자리로 돌아가다.",
+        "덕업일치를 이룰 수 있는 회사에 입사하다."
+      ]
+    },
+    {
+      "year": "2019",
+      "items": [
+        "처음으로 영상팀을 직접 세팅하다."
+      ]
+    },
+    {
+      "year": "2020",
+      "items": [
+        "정식으로 LEAD가 되다.",
+        "생에 첫 라이브 콘텐츠를 성공적으로 제작하다.",
+        "라이브 게임 대회의 성공적인 개최를 이어가다."
+      ]
+    },
+    {
+      "year": "2021",
+      "items": [
+        "콘텐츠에 직접 출연하다.",
+        "콘텐츠 Narr.으로 내 목소리를 처음 입혀 보다.",
+        "사내 스튜디오를 세팅하다.",
+        "TVC를 뉴욕 현지 제작팀과 원격으로 연출, 제작하다.",
+        "전기차 충전 사업을 하는 회사에서 새 도전을 이어가다.",
+        "나무13과 함께 첫 화보 촬영을 진행하다."
+      ]
+    },
+    {
+      "year": "2022",
+      "items": [
+        "인하우스에서 첫 프로덕트 영상을 제작하다.",
+        "브랜드의 이야기를 영상으로 설명하는 법을 배우다."
+      ]
+    },
+    {
+      "year": "2023",
+      "items": [
+        "처음으로 장기 프로젝트 다큐멘터리를 완주하다.",
+        "상해 모터쇼에 가보다.",
+        "중국의 전기차 산업을 직접 보다."
+      ]
+    },
+    {
+      "year": "2024",
+      "items": [
+        "출장의 기록을 콘텐츠로 남기다.",
+        "장기 프로젝트 다큐멘터리의 두 번째 이야기를 제작하다."
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        "업계 최초라는 말을 목표로 콘텐츠를 만들기 시작하다."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "camera",
+      "no": "01",
+      "title": "촬영",
+      "paragraphs": [
+        "중학교 3학년 때부터 조명감독이셨던 아버지의 일터를 자주 따라다녔습니다. 자연스럽게 촬영이나 조명 등에 관심을 갖게 되었습니다.",
+        "고등학교 때 디지털 카메라를 처음 접하여 앵글에 대한 이해도를 높였고, 대학교 때 본격적으로 사진을 취미로 시작하였습니다.",
+        "구도와 화각 등에 대해 공부를 많이 하였고 광고를 전공하였지만, 방송과 촬영 수업을 들으며 이론적인 것을 습득하고 영상(대체로 영화)을 분석하는 취미 같은 버릇이 생겼습니다. 촬영이나 연출, 혹은 편집이나 후반 작업을 어떻게 했을까 하는 궁금증을 해결하는 재미를 느낍니다.",
+        "직접 분석하고, 직접 해 보면서, 나라면 어떻게 했을까에 대한 해결과 R&D를 통해 체득합니다."
+      ],
+      "levels": [
+        {
+          "name": "MASTER",
+          "tools": [
+            "vDSLR",
+            "6mm",
+            "Canon",
+            "Blackmagic",
+            "DJI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "no": "02",
+      "title": "편집",
+      "paragraphs": [
+        "Adobe Premiere Pro와 Final Cut Pro를 모두 사용합니다. Adobe After Effects 운용 능력의 약점을 템플릿과 편집 기술로 보완합니다.",
+        "Adobe Premiere Pro는 많은 소스가 투입되어야 하는 콘텐츠에 사용하지만, 안정성이 아직 부족합니다. Final Cut Pro는 루틴화된 콘텐츠에 사용하며 안정성이 좋지만, 템플릿 활용 범위가 좁습니다. Adobe After Effects는 모션 디자인을 직접 할 수는 없지만, 템플릿의 활용이나 장면 합성은 가능합니다.",
+        "MOTION은 생소하지만 Adobe After Effects와 유사한 제작 툴로, 모션 작업에도 쓸 수 있고 Final Cut Pro의 템플릿을 만드는 용도로 활용합니다. MOTION으로 영상의 템플릿을 만들면 제작 시간이 최소 2.5배에서 최대 4배까지 줄어드는 것을, 4개의 기획과 총 300여 편의 콘텐츠를 만들며 확인하였습니다."
+      ],
+      "levels": [
+        {
+          "name": "MASTER",
+          "tools": [
+            "Final Cut Pro",
+            "Adobe Premiere Pro"
+          ]
+        },
+        {
+          "name": "INTERMEDIATE",
+          "tools": [
+            "MOTION",
+            "Adobe Photoshop"
+          ]
+        },
+        {
+          "name": "BEGINNER",
+          "tools": [
+            "Adobe After Effects"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direct",
+      "no": "03",
+      "title": "연출",
+      "paragraphs": [
+        "영상의 기본은 장르와 상관없이 기본기에 있다는 고집이 있습니다.",
+        "요즘엔 카메라의 수평 맞추는 방법도 모르는 것 같은데 다짜고짜 카메라를 들고 찍습니다. (기술 용어: Handheld) 많은 콘텐츠 제작자들이 오디오의 지향성만 알아도 수음 퀄리티를 높일 수 있습니다. 햇빛이나 인위적인 빛을 흰 종이나 판으로 반사해 얼굴에만 주어도 디테일이 살아납니다. 모든 편집 프로그램의 기본 단축키는 작업에 용이하지 않습니다. 거의 모든 제작자가 그것을 인지하지 못합니다. 후배들에게 처음 영상을 가르칠 땐 단축키부터 바꿔 줍니다.",
+        "이 모든 것에 고집이 생길 수 있었던 것은, 첫 선임 PD님이 영화 출신 PD셨고 첫 직장의 프로젝트가 드라마 형식의 예능이었기 때문입니다. 연출, 촬영, 오디오, 심지어 미술까지 고려해야 했습니다.",
+        "당연히 기본기를 알아야 삼위일체로 영상이 만들어졌고, 자연스럽게 모든 기본기가 체득되어 지금의 고집이 되었습니다."
+      ],
+      "levels": [
+        {
+          "name": "MASTER",
+          "tools": [
+            "타협점 있는 고집"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "no": "04",
+      "title": "전문화된 템플릿 제작",
+      "paragraphs": [
+        "일반적인 제작 환경은 기획, 촬영과 연출, 편집, 후반 작업(디자인), OUTPUT 순으로 진행됩니다. 매 작업마다 후반 작업이 필요하기 때문에 후반 인력과 시간이 소모됩니다.",
+        "기획과 디자인을 템플릿으로 먼저 만든 뒤 촬영과 연출, 편집, OUTPUT으로 진행하면, 기획 단계에서 정한 톤앤매너가 유지되고 후반 작업의 인력과 시간을 아낄 수 있습니다.",
+        "실제로 그 방식으로 수백여 편의 콘텐츠를 만들면서 톤앤매너를 일정하게 유지했고, 안정적으로 콘텐츠를 계속 공급할 수 있는 환경을 만들었습니다.",
+        "그리고 저의 템플릿은 제가 퇴사한 뒤로도 계속 쓰이며 영상이 만들어지고 있음을 보았습니다."
+      ],
+      "levels": [
+        {
+          "name": "MASTER",
+          "tools": [
+            "MOTION (Template)"
+          ]
+        }
+      ],
+      "video": {
+        "youtube": "g8w7yIkgjjY",
+        "heading": "Template",
+        "availability": "ok",
+        "image": {
+          "webp": "assets/images/template.webp",
+          "fallback": "assets/images/template.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "caption": "잡스킬 페이지에 붙어 있던 템플릿 예시 영상입니다."
+      }
+    },
+    {
+      "id": "live",
+      "no": "05",
+      "title": "라이브 스트리밍",
+      "paragraphs": [
+        "방송의 생방송과 다를 바 없는 라이브를 앞두고, 얕은 준비로 시작하고 싶지 않았습니다.",
+        "처음 라이브 프로젝트를 맡았을 때, 앞으로 더 중요해질 라이브 환경을 깊이 있게 시작하고 싶었습니다. 상급자의 동의를 얻어 현업에서 라이브를 운용하시는 감독님들을 직접 컨택해 조언을 받았고, 현장에 나가 배웠습니다. 밤늦게까지 세팅하고 연습하고 복습했습니다.",
+        "처음 진행한 라이브에서 환경 구성, 3옵저버, 1MC, 2프로그램 모니터링, 4채널 오디오, 크로마키 합성, 진행, 후편집을 맡아 마쳤습니다.",
+        "이후 대회를 세 번 더 열었고, 각각 5회차, 3회차, 1회차도 마쳤습니다."
+      ],
+      "levels": [
+        {
+          "name": "MASTER",
+          "tools": [
+            "vMIX",
+            "LIVE",
+            "Chromakey",
+            "동시송출"
+          ]
+        }
+      ]
+    }
+  ],
+  "eras": [
+    {
+      "id": "s1",
+      "label": "~2016",
+      "kicker": "SEASON 1",
+      "title": "기본기와 경험 쌓기",
+      "summary": "2016년 이전. 촬영, 연출, 편집의 기본기를 쌓던 시기입니다.",
+      "groups": [
+        {
+          "id": "contents",
+          "label": "콘텐츠",
+          "original": "CONTENTS",
+          "note": "",
+          "items": [
+            {
+              "id": "s1-contents-01",
+              "type": "youtube",
+              "youtube": "G3C-GR5CNzg",
+              "availability": "ok",
+              "caption": [
+                "원더케이의 전신 Melon TV 콘텐츠 'ASK In a box' 총 진행",
+                "콘텐츠 : 가인,블락비,걸스데이,시크릿,존박,케이윌,오렌지캬라멜,에일리",
+                "현장 연출:김준서"
+              ],
+              "heading": "ASK IN A BOX: Ailee(에일리)_I will show you(보여줄게) [ENG SUB]",
+              "detail": "[뮤직] Melon TV (현, 1 the K / 원더케이) Ask in a box"
+            },
+            {
+              "id": "s1-contents-02",
+              "type": "youtube",
+              "youtube": "KSQub_PkpCM",
+              "availability": "ok",
+              "caption": [
+                "원더케이의 전신 Melon TV 콘텐츠 'ASK In a box' 총 진행",
+                "콘텐츠 : 가인,블락비,걸스데이,시크릿,존박,케이윌,오렌지캬라멜,에일리",
+                "현장 연출:김준서"
+              ],
+              "heading": "ASK IN A BOX: Block B(블락비)_NILLILI MAMBO(닐리리 맘보) [ENG SUB]",
+              "detail": "[뮤직] Melon TV (현, 1 the K / 원더케이) Ask in a box"
+            },
+            {
+              "id": "s1-contents-03",
+              "type": "youtube",
+              "youtube": "-U1EapyCGKQ",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ASK IN A BOX: Orange Caramel(오렌지캬라멜)_Lipstick(립스틱) [ENG SUB]",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-04",
+              "type": "youtube",
+              "youtube": "APRP9uPn2as",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ASK IN A BOX: John Park(존박)_Childlike(철부지) [ENG SUB]",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-05",
+              "type": "youtube",
+              "youtube": "rRoVqQk9pwk",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ASK IN A BOX: K.will(케이윌)_ Please don't...(이러지마 제발) [ENG SUB]",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-06",
+              "type": "youtube",
+              "youtube": "XkhgXnP4NVg",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ASK IN A BOX: Girl's Day(걸스데이)_Don't forget me(나를 잊지마요) [ENG SUB]",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-07",
+              "type": "youtube",
+              "youtube": "B8I-WfGIBHU",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ASK IN A BOX: Gain(가인)_Bloom(피어나) [ENG SUB]",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-08",
+              "type": "youtube",
+              "youtube": "htqB1o0pa6M",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ASK IN A BOX: Secret(시크릿)_ POISON(포이즌) [ENG SUB]",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-09",
+              "type": "youtube",
+              "youtube": "P4QDOr_974Q",
+              "availability": "ok",
+              "caption": [
+                "현장 연출 및 촬영"
+              ],
+              "heading": "힙합 크루 & 콘텐츠 프리스타일 타운 '랩배틀'",
+              "detail": "Feel the TACHY Beat! 프리스타일 랩배틀 뮤직비디오 공개!"
+            },
+            {
+              "id": "s1-contents-10",
+              "type": "youtube",
+              "youtube": "z2mhwvZxmqA",
+              "availability": "ok",
+              "caption": [],
+              "heading": "AMPER (앰퍼) - 지조, 허클베리피, 키비, 라임어택, 랭크에이, 옐로보이즈, 비케이블락",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-11",
+              "type": "youtube",
+              "youtube": "1Ieyd7jPjWA",
+              "availability": "ok",
+              "caption": [
+                "현장 연출 및 촬영"
+              ],
+              "heading": "힙합 크루 & 콘텐츠 프리스타일 타운 '앰퍼'",
+              "detail": "AMPER (앰퍼) - 산이, 지조, 술제이, 넋업샨, 구도자, 라키엘"
+            },
+            {
+              "id": "s1-contents-12",
+              "type": "youtube",
+              "youtube": "syLXxwjUd_Y",
+              "availability": "ok",
+              "caption": [],
+              "heading": "2TURN (투턴) - 개리, 길, 도끼, 더콰이엇 앰퍼쇼",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-13",
+              "type": "youtube",
+              "youtube": "sg74Vpxmujk",
+              "availability": "ok",
+              "caption": [],
+              "heading": "2TURN (투턴) - 긱스, 엠나인",
+              "detail": ""
+            },
+            {
+              "id": "s1-contents-14",
+              "type": "youtube",
+              "youtube": "uW4U4WVVfR8",
+              "availability": "ok",
+              "caption": [
+                "현장 연출 및 촬영"
+              ],
+              "heading": "힙합 크루 & 콘텐츠 프리스타일 타운 '박서'",
+              "detail": "BOXER (박서) - Keys.H vs 우식"
+            },
+            {
+              "id": "s1-contents-15",
+              "type": "youtube",
+              "youtube": "n934vQtx0u4",
+              "availability": "ok",
+              "caption": [
+                "연출, 촬영, 편집"
+              ],
+              "heading": "소울스타 - 음악 예능 콘텐츠",
+              "detail": "소울스타 콘텐츠"
+            }
+          ]
+        },
+        {
+          "id": "pr",
+          "label": "PR",
+          "original": "PR",
+          "note": "",
+          "items": [
+            {
+              "id": "s1-pr-16",
+              "type": "youtube",
+              "youtube": "KPVZp7nVWbA",
+              "availability": "unavailable",
+              "caption": [
+                "PD 입봉작품",
+                "촬영 : 촬영 감독",
+                "편집 : 김준서",
+                "후반 : 김준서",
+                "사운드 : 외주",
+                "총 8부작, 1년 프로젝트"
+              ],
+              "heading": "서울시 X WNI 합작 '서울시 홍보영상'",
+              "detail": ""
+            },
+            {
+              "id": "s1-pr-17",
+              "type": "youtube",
+              "youtube": "PAhDfiObyGc",
+              "availability": "unavailable",
+              "caption": [
+                "PD 입봉작품",
+                "촬영 : 촬영 감독",
+                "편집 : 김준서",
+                "후반 : 김준서",
+                "사운드 : 외주",
+                "총 8부작, 1년 프로젝트"
+              ],
+              "heading": "서울시 X WNI 합작 '서울시 홍보영상'",
+              "detail": ""
+            },
+            {
+              "id": "s1-pr-18",
+              "type": "youtube",
+              "youtube": "48ykmT1MoTE",
+              "availability": "ok",
+              "caption": [
+                "제작 총괄"
+              ],
+              "heading": "PPI 평화 PR",
+              "detail": "PPI 평화 PV"
+            },
+            {
+              "id": "s1-pr-19",
+              "type": "youtube",
+              "youtube": "DzUiMvvwY8k",
+              "availability": "missing",
+              "caption": [
+                "클라이언트 : 3M (KR)",
+                "촬영 : 김준서",
+                "연출 : 김준서",
+                "편집 : 김준서",
+                "후반 : 김준서"
+              ],
+              "heading": "3M Cubitron 연마제 마트 팝업영상",
+              "detail": ""
+            },
+            {
+              "id": "s1-pr-20",
+              "type": "youtube",
+              "youtube": "MM03zYRB6xw",
+              "availability": "ok",
+              "caption": [
+                "CLIENT : 네오위즈",
+                "연출 : 김준서",
+                "촬영 : 김준서",
+                "편집 : 김준서",
+                "후반 : 외주"
+              ],
+              "heading": "[PR] 네오위즈 신작게임 '트리니티2' - 김성모 인터뷰편",
+              "detail": "[네오위즈게임즈]트리니티2_만화작가 김성모 인터뷰 영상.mp4"
+            },
+            {
+              "id": "s1-pr-21",
+              "type": "youtube",
+              "youtube": "A1HCsCj5kNQ",
+              "availability": "ok",
+              "caption": [
+                "Before & After Concept"
+              ],
+              "heading": "에이트 성형외과 PR",
+              "detail": "8 PR"
+            },
+            {
+              "id": "s1-pr-22",
+              "type": "youtube",
+              "youtube": "Ktrx82skEok",
+              "availability": "ok",
+              "caption": [
+                "제작 총괄"
+              ],
+              "heading": "택견 대지]",
+              "detail": "충주시 X 국악단 X 택견전수관 <천명>"
+            },
+            {
+              "id": "s1-pr-23",
+              "type": "youtube",
+              "youtube": "btDKDvnI_cU",
+              "availability": "ok",
+              "caption": [
+                "제작 총괄"
+              ],
+              "heading": "충주시 X 국악단 X 택견전수관 <천명>",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "entertainment",
+          "label": "엔터테인먼트",
+          "original": "ENTERTAINMENT",
+          "note": "",
+          "items": [
+            {
+              "id": "s1-entertainment-24",
+              "type": "youtube",
+              "youtube": "csNNWUSxB5w",
+              "availability": "ok",
+              "caption": [
+                "소속사 자체 제작",
+                "촬영 : 김준서"
+              ],
+              "heading": "A-Pink 'Crystal' MV 촬영",
+              "detail": "Apink 에이핑크 Crystal 크리스탈 M/V"
+            },
+            {
+              "id": "s1-entertainment-25",
+              "type": "youtube",
+              "youtube": "MRjgQH9Lcak",
+              "availability": "ok",
+              "caption": [
+                "아티스트 : 빅스몰",
+                "출연 : 김범진, 전지안",
+                "소속 : WAVEON ent.",
+                "총감독 : 김준서",
+                "촬영 : 김준서 외 1명",
+                "편집 : 김준서",
+                "후반작업 : 김준서"
+              ],
+              "heading": "[MV] 빅스몰 - 식어버린커피 / Sketch Ver.",
+              "detail": "[WAVEON] 빅스몰 1st single 식어버린커피 [Interview]"
+            },
+            {
+              "id": "s1-entertainment-26",
+              "type": "youtube",
+              "youtube": "KMR525DgQC8",
+              "availability": "ok",
+              "caption": [
+                "아티스트 : 빅스몰",
+                "출연 : 김범진, 전지안",
+                "소속 : WAVEON ent.",
+                "총감독 : 김준서",
+                "촬영 : 김준서 외 1명",
+                "편집 : 김준서",
+                "후반작업 : 김준서"
+              ],
+              "heading": "[MV] 빅스몰 - 식어버린커피 / WAVEON ent.",
+              "detail": "[MV] 빅스몰 1st Single 식어버린커피 Full ver."
+            },
+            {
+              "id": "s1-entertainment-27",
+              "type": "youtube",
+              "youtube": "e-ilxcDPbc0",
+              "availability": "ok",
+              "caption": [
+                "연출,촬영,편집 총 감독"
+              ],
+              "heading": "타래 '맨정신' MV (미발매 곡)",
+              "detail": "TARAE MV (미발매)"
+            },
+            {
+              "id": "s1-entertainment-28",
+              "type": "youtube",
+              "youtube": "_HjZ0DlHjr4",
+              "availability": "ok",
+              "caption": [
+                "연출,촬영,편집 총 감독"
+              ],
+              "heading": "Cross K.C - Yes Man (CCM MV)",
+              "detail": "예스맨 MV - CCM"
+            },
+            {
+              "id": "s1-entertainment-29",
+              "type": "youtube",
+              "youtube": "Gup9au22IBI",
+              "availability": "ok",
+              "caption": [
+                "연출,촬영,편집 총 감독"
+              ],
+              "heading": "메렌포 - 별반 MV",
+              "detail": ""
+            },
+            {
+              "id": "s1-entertainment-30",
+              "type": "youtube",
+              "youtube": "MMzeAUzMU24",
+              "availability": "ok",
+              "caption": [
+                "연출,촬영,편집 총 감독"
+              ],
+              "heading": "비트박스 아미 & 김닮 (미발매 곡)",
+              "detail": "비트머신 - 아미"
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "label": "교육",
+          "original": "EDU",
+          "note": "유료 교육 영상은 업로드할 수 없습니다. 26개월 근속하며 100여 편을 제작했습니다.",
+          "items": [
+            {
+              "id": "s1-edu-31",
+              "type": "youtube",
+              "youtube": "Qj7HScn5Qgw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ETOOS교육 PR #1",
+              "detail": "이투스 PR #1"
+            },
+            {
+              "id": "s1-edu-32",
+              "type": "youtube",
+              "youtube": "zKXKv6s0RLY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ETOOS교육 PR #2",
+              "detail": ""
+            },
+            {
+              "id": "s1-edu-33",
+              "type": "youtube",
+              "youtube": "HI5AexYf1NM",
+              "availability": "ok",
+              "caption": [],
+              "heading": "ETOOS교육 PR #3",
+              "detail": "이투스교육 PR #3"
+            },
+            {
+              "id": "s1-edu-34",
+              "type": "youtube",
+              "youtube": "wX9iRcQnHng",
+              "availability": "ok",
+              "caption": [
+                "촬영 : 김준서 외 동료1",
+                "편집 : 김준서",
+                "후반 : 김준서"
+              ],
+              "heading": "ETOOS Talk Show Contents",
+              "detail": "[리얼 입시][5회-1부_Full] 특수대학교 총정리!!"
+            },
+            {
+              "id": "s1-edu-35",
+              "type": "youtube",
+              "youtube": "Le1Q2J4W7Is",
+              "availability": "unavailable",
+              "caption": [
+                "ETOOSINDIA 파견 제작",
+                "기획 : 김준서",
+                "연출 : 김준서",
+                "촬영 : 김준서 , 동료1",
+                "편집 : 김준서"
+              ],
+              "heading": "ETOOSINDIA Tablet Guide Video",
+              "detail": ""
+            },
+            {
+              "id": "s1-edu-36",
+              "type": "youtube",
+              "youtube": "hgrFsmWjUqc",
+              "availability": "ok",
+              "caption": [
+                "ETOOSINDIA 파견 제작",
+                "기획 : 김준서",
+                "연출 : 김준서",
+                "촬영 : 김준서",
+                "편집 : 김준서"
+              ],
+              "heading": "ETOOSINDIA Lecture 50% Sale Promotion Video",
+              "detail": "ETOOS INDIA 50% PR VIDEO (2015)"
+            },
+            {
+              "id": "s1-edu-37",
+              "type": "youtube",
+              "youtube": "im5tgkm5Msk",
+              "availability": "unavailable",
+              "caption": [
+                "ETOOSINDIA 파견 제작",
+                "기획 : 김준서",
+                "연출 : 김준서",
+                "촬영 : 김준서",
+                "편집 : 김준서"
+              ],
+              "heading": "ETOOSINDIA Webpage Guide Video",
+              "detail": ""
+            },
+            {
+              "id": "s1-edu-38",
+              "type": "youtube",
+              "youtube": "4W_eyTsKDNU",
+              "availability": "unavailable",
+              "caption": [
+                "ETOOSINDIA 파견 제작",
+                "기획 : 김준서",
+                "연출 : 김준서",
+                "촬영 : 김준서",
+                "편집 : 김준서"
+              ],
+              "heading": "ETOOSINDIA SmartLearningCenter PV",
+              "detail": ""
+            },
+            {
+              "id": "s1-edu-39",
+              "type": "youtube",
+              "youtube": "H3QqFxsBB9E",
+              "availability": "ok",
+              "caption": [
+                "촬영 : 동료",
+                "조명 : 김준서",
+                "오디오 : 김준서",
+                "부조종실 : 김준서",
+                "편집 : 오마이스쿨"
+              ],
+              "heading": "오마이스쿨 인문학 특강 (스튜디오 부조종실 총괄)",
+              "detail": "[최진기의 2016 세계경제전망] - 세계경제 위기의 시나리오를 찾아서"
+            }
+          ]
+        },
+        {
+          "id": "contest",
+          "label": "콘테스트",
+          "original": "CONTEST",
+          "note": "",
+          "items": [
+            {
+              "id": "s1-contest-40",
+              "type": "youtube",
+              "youtube": "ugofDibMNJI",
+              "availability": "ok",
+              "caption": [
+                "MLB 콘테스트 대상 수상"
+              ],
+              "heading": "MAKE YOUR PRESENT STORY - MLB",
+              "detail": ""
+            },
+            {
+              "id": "s1-contest-41",
+              "type": "youtube",
+              "youtube": "cg0tYuR4Sio",
+              "availability": "ok",
+              "caption": [
+                "MLB 콘테스트 은상"
+              ],
+              "heading": "MAKE YOUR BASEBALL STORY - MLB",
+              "detail": ""
+            },
+            {
+              "id": "s1-contest-42",
+              "type": "youtube",
+              "youtube": "SDB98qY3agY",
+              "availability": "ok",
+              "caption": [
+                "주제 : 빵셔틀"
+              ],
+              "heading": "29초 영화제 일반부 '최우수상'",
+              "detail": "29초 영화제 최우수상 수상"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "2016–2024",
+      "kicker": "SEASON 2",
+      "title": "기본기와 경험을 능력으로 발휘",
+      "summary": "2016년부터 2024년. 뉴미디어, 게임, 라이브로 역할을 넓힌 시기입니다.",
+      "groups": [
+        {
+          "id": "tvc",
+          "label": "TVC",
+          "original": "TVC",
+          "note": "비공식 클립입니다. 원문 표기: Unofficial Clip.",
+          "items": [
+            {
+              "id": "s2-tvc-01",
+              "type": "youtube",
+              "youtube": "kck7a-Ofw2s",
+              "availability": "ok",
+              "caption": [
+                "외주 총괄",
+                "제작 : 유니딧"
+              ],
+              "heading": "라인게임즈 언디셈버 해외 로케 TVC (뉴욕편)",
+              "detail": "[LINE GAMES] UNDECEMBER NEWYORK"
+            },
+            {
+              "id": "s2-tvc-02",
+              "type": "youtube",
+              "youtube": "aSX5YP4BPRk",
+              "availability": "ok",
+              "caption": [
+                "외주 총괄",
+                "제작 : 유니딧"
+              ],
+              "heading": "라인게임즈 언디셈버 해외 로케 TVC (볼링편)",
+              "detail": ""
+            },
+            {
+              "id": "s2-tvc-03",
+              "type": "youtube",
+              "youtube": "VX4ruR2Bmmo",
+              "availability": "ok",
+              "caption": [
+                "외주 총괄",
+                "제작 : 유니딧"
+              ],
+              "heading": "라인게임즈 언디셈버 해외 로케 TVC (댄스편)",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "label": "사회공헌",
+          "original": "사회공헌 프로젝트",
+          "note": "",
+          "items": [
+            {
+              "id": "s2-social-04",
+              "type": "youtube",
+              "youtube": "Ra5HKQOLVw4",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[2019 앤어워드 수상작] 1%를 낮추기 위한 노력",
+              "detail": ""
+            },
+            {
+              "id": "s2-social-05",
+              "type": "youtube",
+              "youtube": "7r8MCBinEnQ",
+              "availability": "ok",
+              "caption": [],
+              "heading": "Dragon Flight Sunshine (Piano ver)",
+              "detail": ""
+            },
+            {
+              "id": "s2-social-06",
+              "type": "youtube",
+              "youtube": "ok7Um__e_eo",
+              "availability": "ok",
+              "caption": [],
+              "heading": "Dragon Flight BGM Making & Interview Film.",
+              "detail": ""
+            },
+            {
+              "id": "s2-social-07",
+              "type": "youtube",
+              "youtube": "iTG1XZF0eCw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "Samsung #DoWhatYouCant with sellev.",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "newmedia",
+          "label": "뉴미디어",
+          "original": "NEWMEDIA CONTENTS",
+          "note": "전체 콘텐츠의 90%에 템플릿을 사용했습니다. 현재도 해당 채널 콘텐츠에 그 템플릿이 쓰이고 있습니다. 약 300여 편 이상.",
+          "items": [
+            {
+              "id": "s2-newmedia-08",
+              "type": "youtube",
+              "youtube": "J1Z3ALYX3Rw",
+              "availability": "ok",
+              "caption": [
+                "기획 : sellev.",
+                "현장연출 : 김준서",
+                "현장촬영 : 김준서 외 동료2",
+                "이후 PUBG와의 협업으로",
+                "자체 컨텐츠 (sellev.SQUAD) 진행을 위한 미팅을 하고 지원받음"
+              ],
+              "heading": "[인터뷰] sellev. people 'PUBG 김창한 대표'",
+              "detail": "배틀그라운드 PUBG 대표 김창한 인터뷰"
+            },
+            {
+              "id": "s2-newmedia-09",
+              "type": "youtube",
+              "youtube": "DVY4GhUBdEI",
+              "availability": "ok",
+              "caption": [],
+              "heading": "JORDAN TALK with sellev.",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-10",
+              "type": "youtube",
+              "youtube": "JOgYBGTjqow",
+              "availability": "ok",
+              "caption": [],
+              "heading": "REBELS ON AIR POWERED BY AIR MAX #COLLABORATOR",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-11",
+              "type": "youtube",
+              "youtube": "S6-brwlmwq4",
+              "availability": "ok",
+              "caption": [],
+              "heading": "나이키 스니커즈 토크 삭다트편 ㅣNike Sneakers Talk",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-12",
+              "type": "youtube",
+              "youtube": "Q2BHEQpZAMs",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[ENG SUB] \"늙어서 깨달으면 큰일나! 젊은이는 늙고 늙은이는 죽어요\"",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-13",
+              "type": "youtube",
+              "youtube": "OP59RJWIoBA",
+              "availability": "ok",
+              "caption": [],
+              "heading": "SK-II I Never Expire by sellev.",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-14",
+              "type": "youtube",
+              "youtube": "fFHL-kOrMhY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "퇴사를 고민하고 있는 당신에게 - 김이나/김희윤/김슬아/케빈 딜레이니 [sellev 몰아보기]",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-15",
+              "type": "youtube",
+              "youtube": "iZnC6Til0XY",
+              "availability": "ok",
+              "caption": [
+                "출연 : 이말년,주호민,후렛샤",
+                "기획 : sellev. X 만화가족",
+                "현장세팅 : 김준서 및 동료3",
+                "기술감독 : 김준서",
+                "현장연출 : 김준서 및 동료1"
+              ],
+              "heading": "[강연] sellev.STAGE+ / 이말년,주호민,후렛샤",
+              "detail": "만화가 이말년, 주호민, 후렛샤 / 0.1% 만화가들의 웹툰 노하우"
+            },
+            {
+              "id": "s2-newmedia-16",
+              "type": "youtube",
+              "youtube": "OYtletsg2UM",
+              "availability": "ok",
+              "caption": [],
+              "heading": "🔫배그 할 때 이런 애들 꼭 있다!",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-17",
+              "type": "youtube",
+              "youtube": "YDH8CG9xfsU",
+              "availability": "ok",
+              "caption": [],
+              "heading": "원밀리언 댄스 스튜디오 수석 안무가 리아킴",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-18",
+              "type": "youtube",
+              "youtube": "ha6Vyl7ZZLA",
+              "availability": "ok",
+              "caption": [],
+              "heading": "스포츠 스태킹 국가대표 최현종 / 1.784초, 소년이 정상에 오른 시간",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-19",
+              "type": "youtube",
+              "youtube": "5xspFMEjol8",
+              "availability": "ok",
+              "caption": [],
+              "heading": "모델 박성진 / 에르메스 샵에는 나의 조각상이 있다.",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-20",
+              "type": "youtube",
+              "youtube": "UZgJXQiewck",
+              "availability": "ok",
+              "caption": [],
+              "heading": "래퍼 HAON (김하온) 다큐멘터리",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-21",
+              "type": "youtube",
+              "youtube": "uwWpmNM17QQ",
+              "availability": "ok",
+              "caption": [],
+              "heading": "디즈니 최고가 된 한국인, 빨강 초록 없이 이루다. / 캐릭터 디자이너 김상진",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-22",
+              "type": "youtube",
+              "youtube": "hUZuOYO_BAA",
+              "availability": "ok",
+              "caption": [],
+              "heading": "멋쟁이사자처럼 프로그래머 이두희 / 더 이상 나를 천재해커라 부르지 마라",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-23",
+              "type": "youtube",
+              "youtube": "e2ZAxmZdIvo",
+              "availability": "ok",
+              "caption": [],
+              "heading": "도끼가 살던 월 2억 펜트하우스, 서울드래곤시티에 가다!_sellev.Superrich",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-24",
+              "type": "youtube",
+              "youtube": "w3NxoSg17Fc",
+              "availability": "ok",
+              "caption": [],
+              "heading": "래퍼 비와이 인터뷰",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-25",
+              "type": "youtube",
+              "youtube": "Ul7rwCaUgaY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "사진작가 김중만 / 사막을 다녀온 후 내 인생이 바뀌었다",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-26",
+              "type": "youtube",
+              "youtube": "d0ZB4n1mOaM",
+              "availability": "ok",
+              "caption": [],
+              "heading": "아카데미가 주목한 충격 실화, '랜드 오브 마인'을 말하다",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-27",
+              "type": "youtube",
+              "youtube": "oqNRo3y__b8",
+              "availability": "ok",
+              "caption": [],
+              "heading": "소이연남 임동혁 / 연남동 229-67 여기는 태국입니다",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-28",
+              "type": "youtube",
+              "youtube": "qvYOj48Ce-E",
+              "availability": "ok",
+              "caption": [],
+              "heading": "드림웍스 촬영감독 전용덕 / 드림웍스가 사랑한 한국인",
+              "detail": ""
+            },
+            {
+              "id": "s2-newmedia-29",
+              "type": "youtube",
+              "youtube": "53UehhuHQso",
+              "availability": "ok",
+              "caption": [],
+              "heading": "\"저를 구속하는 것이 너무 많아요\" / 래퍼 빈지노(Beenzino)",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "election",
+          "label": "장미대선",
+          "original": "장미대선 투표독려 프로젝트",
+          "note": "맡겨주세요, 뽑아주세요, 나에게 투표란?",
+          "items": [
+            {
+              "id": "s2-election-30",
+              "type": "youtube",
+              "youtube": "8a7pOVMSUrw",
+              "availability": "ok",
+              "caption": [
+                "재능기부 프로젝트",
+                "제작PM , 촬영 , DI",
+                "100% 참여"
+              ],
+              "heading": "장미대선 투표독려 프로젝트 '뽑아주세요'",
+              "detail": ""
+            },
+            {
+              "id": "s2-election-31",
+              "type": "youtube",
+              "youtube": "if4bZ4630-s",
+              "availability": "ok",
+              "caption": [
+                "재능기부 프로젝트",
+                "제작PM , 촬영 , DI",
+                "100% 참여"
+              ],
+              "heading": "장미대선 투표독려 프로젝트 '맡겨주세요'",
+              "detail": ""
+            },
+            {
+              "id": "s2-election-32",
+              "type": "youtube",
+              "youtube": "rPp3DLZrCPU",
+              "availability": "ok",
+              "caption": [
+                "재능기부 프로젝트",
+                "제작PM , 촬영 , DI",
+                "100% 참여"
+              ],
+              "heading": "장미대선 투표독려 프로젝트 '나에게투표란?'",
+              "detail": ""
+            },
+            {
+              "id": "s2-election-33",
+              "type": "image",
+              "heading": "0509 장미 프로젝트",
+              "detail": "",
+              "caption": [
+                "‘0509 장미 프로젝트’는 무소속·무협찬·노개런티로 투표 독려 콘텐츠를 만들자는 취지에 공감한 다양한 분들이 함께 했습니다."
+              ],
+              "alt": "0509 장미 프로젝트 소개 카드",
+              "image": {
+                "webp": "assets/images/rose.webp",
+                "fallback": "assets/images/rose.jpg",
+                "width": 1600,
+                "height": 900
+              }
+            }
+          ]
+        },
+        {
+          "id": "withus",
+          "label": "위더스 영화제",
+          "original": "제2회 위더스 장애인 인권 영화제",
+          "note": "첫 관악구 × 민간 협작 사회공헌 영화제 영상.",
+          "items": [
+            {
+              "id": "s2-withus-34",
+              "type": "youtube",
+              "youtube": "YlTEVd8k21g",
+              "availability": "ok",
+              "caption": [],
+              "heading": "제2회 위더스 관악장애인인권영화제 1부 개막식 행사",
+              "detail": ""
+            },
+            {
+              "id": "s2-withus-35",
+              "type": "youtube",
+              "youtube": "5atpTp4fsTY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "제2회 위더스 관악장애인인권영화제 2부 감독과의 대화(영화 '여우와 두루미')",
+              "detail": ""
+            },
+            {
+              "id": "s2-withus-36",
+              "type": "youtube",
+              "youtube": "PJSfEwpKz2U",
+              "availability": "ok",
+              "caption": [],
+              "heading": "제2회 위더스 관악장애인인권영화제 2부 폐막공연, 엔딩, 쿠키영상",
+              "detail": ""
+            },
+            {
+              "id": "s2-withus-37",
+              "type": "image",
+              "heading": "제2회 위더스 관악 장애인 인권 영화제",
+              "detail": "",
+              "caption": [],
+              "alt": "제2회 위더스 관악 장애인 인권 영화제 영상 화면",
+              "image": {
+                "webp": "assets/images/withus.webp",
+                "fallback": "assets/images/withus.jpg",
+                "width": 1600,
+                "height": 900
+              }
+            }
+          ]
+        },
+        {
+          "id": "game",
+          "label": "게임",
+          "original": "GAME",
+          "note": "인게임 영상과 대외비 프로젝트는 제외했습니다. 영상팀 LEAD로 2021년 300여 편, 2022년 500여 편(40% 이상 성장)의 프로젝트와 사내외 콘텐츠 제작을 이끌었습니다.",
+          "items": [
+            {
+              "id": "s2-game-38",
+              "type": "link",
+              "heading": "퀀텀나이츠 메인 루틴 영상",
+              "detail": "",
+              "caption": [],
+              "alt": "퀀텀나이츠 메인 화면",
+              "image": {
+                "webp": "assets/images/qk.webp",
+                "fallback": "assets/images/qk.jpg",
+                "width": 1347,
+                "height": 850
+              },
+              "href": "https://qk.line.games/"
+            },
+            {
+              "id": "s2-game-39",
+              "type": "youtube",
+              "youtube": "jv3uci2riSM",
+              "availability": "ok",
+              "caption": [],
+              "heading": "LINE Games│직원들이 소개하는 라인게임즈",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-40",
+              "type": "youtube",
+              "youtube": "cVO1WiVYzkE",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[SMASH LEGENDS] New Mode, Harvest in SMASH LEGENDS!",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-41",
+              "type": "youtube",
+              "youtube": "1et9PmNMZQc",
+              "availability": "ok",
+              "caption": [
+                "* 재생시 회사 사전인터뷰 내용이 바로 재생됩니다.",
+                "< 01:05:32 > PUBG office war 대회",
+                "sellev. 대표로 동료 3명과 함께 대회출전"
+              ],
+              "heading": "[대회] PUBG office war '직장인 대회 참여 - 닉네임 : GABUJANG'",
+              "detail": "PUBG OFFICE WAR 회사 대항전 (Full VOD) | 배틀그라운드"
+            },
+            {
+              "id": "s2-game-42",
+              "type": "youtube",
+              "youtube": "1z1Iv_o9kWE",
+              "availability": "unavailable",
+              "caption": [],
+              "heading": "제목을 확인하지 못한 영상",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-43",
+              "type": "youtube",
+              "youtube": "8pFr9_7SXs0",
+              "availability": "unavailable",
+              "caption": [],
+              "heading": "제목을 확인하지 못한 영상",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-44",
+              "type": "youtube",
+              "youtube": "z-Cw50VY77Y",
+              "availability": "unavailable",
+              "caption": [],
+              "heading": "제목을 확인하지 못한 영상",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-45",
+              "type": "youtube",
+              "youtube": "nsUF5D1EGJw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진, 8/23 출항!] 심규혁, 강수진, 강구한 성우님이 말하는 대항해시대 이야기",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-46",
+              "type": "youtube",
+              "youtube": "XXR1wnQe-1w",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 배타고 세계속으로 ~ 올 여름 놓쳐선 안될 아름다운 지중해 편 ~",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-47",
+              "type": "youtube",
+              "youtube": "kLpr1nWUaMM",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 우리가 바라던 바다편",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-48",
+              "type": "youtube",
+              "youtube": "z-Mxy_GdZ6Q",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 콘텐츠 살펴보기, '교역 편'",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-49",
+              "type": "youtube",
+              "youtube": "tuhD6PMPxEk",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 콘텐츠 살펴보기, '전투 편'",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-50",
+              "type": "youtube",
+              "youtube": "sqal2bNLlMw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 콘텐츠 살펴보기, '항해 편'",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-51",
+              "type": "youtube",
+              "youtube": "drtrgcbkicY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 2차 CBT 4K 메인 영상 / 2nd CBT Main trailer 4K Ver.",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-52",
+              "type": "youtube",
+              "youtube": "95pxJpRITi0",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 대항해시대2와 비교해보는 대항해시대 오리진!",
+              "detail": ""
+            },
+            {
+              "id": "s2-game-53",
+              "type": "youtube",
+              "youtube": "lUchCvP-Nro",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[대항해시대 오리진] 특별 제독님을 위한, 시크릿박스 언박싱!🎁",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "live",
+          "label": "라이브",
+          "original": "LIVE (+E SPORTS)",
+          "note": "세팅, 제작, 진행, 후작업 전체를 총괄했습니다.",
+          "items": [
+            {
+              "id": "s2-live-54",
+              "type": "youtube",
+              "youtube": "yJRviuL9r4M",
+              "availability": "ok",
+              "caption": [],
+              "heading": "[로얄크라운] '로얄 대난투' – 1회차 경기(하이라이트)",
+              "detail": ""
+            },
+            {
+              "id": "s2-live-55",
+              "type": "youtube",
+              "youtube": "XkE28Nexxhs",
+              "availability": "missing",
+              "caption": [],
+              "heading": "제목을 확인하지 못한 영상",
+              "detail": ""
+            },
+            {
+              "id": "s2-live-56",
+              "type": "youtube",
+              "youtube": "BNXeFTvVK-g",
+              "availability": "missing",
+              "caption": [],
+              "heading": "제목을 확인하지 못한 영상",
+              "detail": ""
+            },
+            {
+              "id": "s2-live-57",
+              "type": "youtube",
+              "youtube": "wDtFjP_R0-I",
+              "availability": "missing",
+              "caption": [],
+              "heading": "제목을 확인하지 못한 영상",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "etc",
+          "label": "기타",
+          "original": "ETC",
+          "note": "출연.",
+          "items": [
+            {
+              "id": "s2-etc-58",
+              "type": "youtube",
+              "youtube": "Ho11cLJLHm4",
+              "availability": "ok",
+              "caption": [],
+              "heading": "텔레비젼에 내가 나왔으면 정말 좋겠네~",
+              "detail": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "label": "2024–",
+      "kicker": "SEASON 2.5",
+      "title": "미래산업에 대비하기, AI",
+      "summary": "BRITE ENERGY PARTNERS 전기차 충전 사업 부문. 인하우스에서 브랜드 영상을 만듭니다.",
+      "groups": [
+        {
+          "id": "product",
+          "label": "프로덕트",
+          "original": "Product Video",
+          "note": "인하우스 제작. 원문 표기: Created in-house.",
+          "items": [
+            {
+              "id": "s25-product-01",
+              "type": "youtube",
+              "youtube": "0gK1q6UpmVM",
+              "availability": "ok",
+              "caption": [],
+              "heading": "⚡ 버튼 하나만 누르면 충전 시작. 더 간편해진 전기차 급속 충전, 워터 🌊",
+              "detail": ""
+            },
+            {
+              "id": "s25-product-02",
+              "type": "youtube",
+              "youtube": "bH9gXgYhGT8",
+              "availability": "ok",
+              "caption": [],
+              "heading": "뭐? 전기차 충전, 3초?",
+              "detail": ""
+            },
+            {
+              "id": "s25-product-03",
+              "type": "youtube",
+              "youtube": "jNWAeDenmyw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "더 스마트해진 Water 앱: 잠금화면에서 충전 현황을 한눈에!",
+              "detail": ""
+            },
+            {
+              "id": "s25-product-04",
+              "type": "youtube",
+              "youtube": "e3Lz_ACeD8c",
+              "availability": "ok",
+              "caption": [],
+              "heading": "NACS is coming!",
+              "detail": ""
+            },
+            {
+              "id": "s25-product-05",
+              "type": "youtube",
+              "youtube": "GRLrigtabT0",
+              "availability": "ok",
+              "caption": [],
+              "heading": "웰컴 테슬라 ⚡워터, 국내 최초 테슬라 충전기 도로공사 휴게소 도입!",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "trip",
+          "label": "출장",
+          "original": "Business Trip",
+          "note": "Shanghai. Shanghai Auto Show 2025.",
+          "items": [
+            {
+              "id": "s25-trip-06",
+              "type": "youtube",
+              "youtube": "TJvqupXXMek",
+              "availability": "ok",
+              "caption": [],
+              "heading": "우리만 몰랐던 중국 전기차의 본 모습, 2025 상하이 모터쇼",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "documentary",
+          "label": "롱폼 다큐멘터리",
+          "original": "Long-form Documentary",
+          "note": "인하우스 제작.",
+          "items": [
+            {
+              "id": "s25-documentary-07",
+              "type": "youtube",
+              "youtube": "yn3FxH51XjU",
+              "availability": "ok",
+              "caption": [],
+              "heading": "죽어도 내연차로 못 돌아가는 이유",
+              "detail": ""
+            },
+            {
+              "id": "s25-documentary-08",
+              "type": "youtube",
+              "youtube": "72ZLgaVE0jo",
+              "availability": "ok",
+              "caption": [],
+              "heading": "“전기차 그만 괴롭히세요” 오너들이 말하는 현실 🫢 (인프라는 핑계?)",
+              "detail": ""
+            },
+            {
+              "id": "s25-documentary-09",
+              "type": "youtube",
+              "youtube": "EJEk7JHQy8k",
+              "availability": "ok",
+              "caption": [],
+              "heading": "“죽어도 다시 내연차 안 갑니다” 전기차 오너들의 진짜 결론 ☝🏼",
+              "detail": ""
+            },
+            {
+              "id": "s25-documentary-10",
+              "type": "youtube",
+              "youtube": "rmB8h8haJRk",
+              "availability": "ok",
+              "caption": [],
+              "heading": "전기차 충전소 굳이 왜 이렇게 만들까?",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "interview",
+          "label": "오너 인터뷰",
+          "original": "EV OWNER INTERVIEW",
+          "note": "인하우스 제작.",
+          "items": [
+            {
+              "id": "s25-interview-11",
+              "type": "youtube",
+              "youtube": "Byv80OIv8bw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "전기차를 선택한 이유?",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-12",
+              "type": "youtube",
+              "youtube": "ikX_kRn2CG4",
+              "availability": "ok",
+              "caption": [],
+              "heading": "꾸준해라, 버텨라.",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-13",
+              "type": "youtube",
+              "youtube": "3V6Y4zfLDlg",
+              "availability": "ok",
+              "caption": [],
+              "heading": "돌연 사라진 개그맨 김시덕이 전기차를 타는 이유",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-14",
+              "type": "youtube",
+              "youtube": "G3zBRj_mYzw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "“나만의 KTX, 로맨틱한 전기차”, 5년 차 전기차 오너 쇼호스트 이서진의 솔직 고백 🩵",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-15",
+              "type": "youtube",
+              "youtube": "oBuRcGk_0Wk",
+              "availability": "ok",
+              "caption": [],
+              "heading": "튜닝 어디 하셨어요? 🚗",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-16",
+              "type": "youtube",
+              "youtube": "R2RwBPtN2a0",
+              "availability": "ok",
+              "caption": [],
+              "heading": "전기차에 뭘 튜닝 했길래… 🚗",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-17",
+              "type": "youtube",
+              "youtube": "ypUEUitrVS4",
+              "availability": "ok",
+              "caption": [],
+              "heading": "테슬라 1,000대로 선보인 ‘한테타’ 님의 비밀: 전기차를 향한 열정과 이유",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-18",
+              "type": "youtube",
+              "youtube": "wZ1bxLxjbVI",
+              "availability": "ok",
+              "caption": [],
+              "heading": "왜 클래식카를 전기차로 개조해요? #전기차컨버전",
+              "detail": ""
+            },
+            {
+              "id": "s25-interview-19",
+              "type": "youtube",
+              "youtube": "Z24aAhrdj6w",
+              "availability": "ok",
+              "caption": [],
+              "heading": "페라리 F1이 놓친 인재, 공기역학으로 세계를 바꾸다! ADRO 윤승현 대표의 혁신 스토리 🚀",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "label": "랜드마크 PR",
+          "original": "LANDMARK PR",
+          "note": "인하우스 제작.",
+          "items": [
+            {
+              "id": "s25-landmark-20",
+              "type": "youtube",
+              "youtube": "MHQkJ6wLnMY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 예산예당호휴게소 오픈 🥳",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-21",
+              "type": "youtube",
+              "youtube": "ySAeX46Dk9o",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 양양 서피비치 오픈",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-22",
+              "type": "youtube",
+              "youtube": "6asOp0GMiDw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 태안 몽산포해수욕장 오픈",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-23",
+              "type": "youtube",
+              "youtube": "VIdcLdJtfNw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 보령 대천해수욕장 오픈",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-24",
+              "type": "youtube",
+              "youtube": "sah3Vfba1Jg",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 경남 거제식물원 오픈",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-25",
+              "type": "youtube",
+              "youtube": "xxzBDlfKMRo",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 버거킹 제주애월DT 오픈 🍔",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-26",
+              "type": "youtube",
+              "youtube": "rGLJX0a2Gvo",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 서여주휴게소 창원방향 오픈 🩵",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-27",
+              "type": "youtube",
+              "youtube": "Jfk-lzZQjzc",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 용인휴게소 양방향 추가 오픈 🩵 - 본편",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-28",
+              "type": "youtube",
+              "youtube": "FBfnzP8Lvos",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 내린천휴게소 오픈👏🏼 - 본편",
+              "detail": ""
+            },
+            {
+              "id": "s25-landmark-29",
+              "type": "youtube",
+              "youtube": "rWs1ad_WzBY",
+              "availability": "ok",
+              "caption": [],
+              "heading": "워터 고양 일산호수공원 대규모 충전소 오픈 🌿- 본편",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "collab",
+          "label": "협업",
+          "original": "Collaboration",
+          "note": "인하우스 제작.",
+          "items": [
+            {
+              "id": "s25-collab-30",
+              "type": "youtube",
+              "youtube": "CE3dnQ9n-XE",
+              "availability": "ok",
+              "caption": [],
+              "heading": "이제 쏘카도 워터에서 충전! 지금 충전하면 선물까지! 🎁 - 본편",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "exhibition",
+          "label": "전시",
+          "original": "Exhibition Coverage",
+          "note": "인하우스 제작.",
+          "items": [
+            {
+              "id": "s25-exhibition-31",
+              "type": "youtube",
+              "youtube": "uBmyKLEF9vc",
+              "availability": "ok",
+              "caption": [],
+              "heading": "EV TREND KOREA 2024 다녀왔어요!",
+              "detail": ""
+            },
+            {
+              "id": "s25-exhibition-32",
+              "type": "youtube",
+              "youtube": "1I5XUgwTh6c",
+              "availability": "ok",
+              "caption": [],
+              "heading": "EV TREND KOREA 2025 대한민국 올해의 충전사 ‘워터’ – 환경부 장관상 수상! - 본편",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "stills",
+          "label": "스틸",
+          "original": "aboutus",
+          "note": "본문의 ‘존재’에 연결되어 있던, 메뉴에는 없는 갤러리입니다. 개별 캡션은 원본에 없었습니다.",
+          "items": [
+            {
+              "id": "s25-stills-01",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-01.webp",
+                "fallback": "assets/images/still-01.jpg",
+                "width": 1600,
+                "height": 1068
+              }
+            },
+            {
+              "id": "s25-stills-02",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-02.webp",
+                "fallback": "assets/images/still-02.jpg",
+                "width": 1280,
+                "height": 854
+              }
+            },
+            {
+              "id": "s25-stills-03",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-03.webp",
+                "fallback": "assets/images/still-03.jpg",
+                "width": 1280,
+                "height": 854
+              }
+            },
+            {
+              "id": "s25-stills-04",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-04.webp",
+                "fallback": "assets/images/still-04.jpg",
+                "width": 1600,
+                "height": 1068
+              }
+            },
+            {
+              "id": "s25-stills-05",
+              "type": "youtube",
+              "youtube": "-WzzHePmhwo",
+              "availability": "ok",
+              "heading": "AI Water Charger",
+              "detail": "",
+              "caption": []
+            },
+            {
+              "id": "s25-stills-06",
+              "type": "youtube",
+              "youtube": "FT9bey1VofM",
+              "availability": "ok",
+              "heading": "워터, 어떻게 충전하나요?",
+              "detail": "",
+              "caption": []
+            },
+            {
+              "id": "s25-stills-07",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-05.webp",
+                "fallback": "assets/images/still-05.jpg",
+                "width": 1600,
+                "height": 900
+              }
+            },
+            {
+              "id": "s25-stills-08",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-06.webp",
+                "fallback": "assets/images/still-06.jpg",
+                "width": 1600,
+                "height": 900
+              }
+            },
+            {
+              "id": "s25-stills-09",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-07.webp",
+                "fallback": "assets/images/still-07.jpg",
+                "width": 726,
+                "height": 400
+              }
+            },
+            {
+              "id": "s25-stills-10",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-08.webp",
+                "fallback": "assets/images/still-08.jpg",
+                "width": 683,
+                "height": 512
+              }
+            },
+            {
+              "id": "s25-stills-11",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-09.webp",
+                "fallback": "assets/images/still-09.jpg",
+                "width": 966,
+                "height": 544
+              }
+            },
+            {
+              "id": "s25-stills-12",
+              "type": "image",
+              "heading": "스틸",
+              "detail": "",
+              "caption": [],
+              "alt": "메뉴에 없던 갤러리의 스틸",
+              "image": {
+                "webp": "assets/images/still-10.webp",
+                "fallback": "assets/images/still-10.jpg",
+                "width": 620,
+                "height": 828
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footerNote": "본 사이트는 개인 포트폴리오이며 상업적 목적이 아닙니다. 사용된 일부 이미지와 글꼴에는 별도의 출처가 있습니다."
+}
