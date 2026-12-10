@@ -628,38 +628,6 @@
           "note": "",
           "items": [
             {
-              "id": "s1-pr-16",
-              "type": "youtube",
-              "youtube": "KPVZp7nVWbA",
-              "availability": "unavailable",
-              "caption": [
-                "PD 입봉작품",
-                "촬영 : 촬영 감독",
-                "편집 : 김준서",
-                "후반 : 김준서",
-                "사운드 : 외주",
-                "총 8부작, 1년 프로젝트"
-              ],
-              "heading": "서울시 X WNI 합작 '서울시 홍보영상'",
-              "detail": ""
-            },
-            {
-              "id": "s1-pr-17",
-              "type": "youtube",
-              "youtube": "PAhDfiObyGc",
-              "availability": "unavailable",
-              "caption": [
-                "PD 입봉작품",
-                "촬영 : 촬영 감독",
-                "편집 : 김준서",
-                "후반 : 김준서",
-                "사운드 : 외주",
-                "총 8부작, 1년 프로젝트"
-              ],
-              "heading": "서울시 X WNI 합작 '서울시 홍보영상'",
-              "detail": ""
-            },
-            {
               "id": "s1-pr-18",
               "type": "youtube",
               "youtube": "48ykmT1MoTE",
@@ -669,21 +637,6 @@
               ],
               "heading": "PPI 평화 PR",
               "detail": "PPI 평화 PV"
-            },
-            {
-              "id": "s1-pr-19",
-              "type": "youtube",
-              "youtube": "DzUiMvvwY8k",
-              "availability": "missing",
-              "caption": [
-                "클라이언트 : 3M (KR)",
-                "촬영 : 김준서",
-                "연출 : 김준서",
-                "편집 : 김준서",
-                "후반 : 김준서"
-              ],
-              "heading": "3M Cubitron 연마제 마트 팝업영상",
-              "detail": ""
             },
             {
               "id": "s1-pr-20",
@@ -880,21 +833,6 @@
               "detail": "[리얼 입시][5회-1부_Full] 특수대학교 총정리!!"
             },
             {
-              "id": "s1-edu-35",
-              "type": "youtube",
-              "youtube": "Le1Q2J4W7Is",
-              "availability": "unavailable",
-              "caption": [
-                "ETOOSINDIA 파견 제작",
-                "기획 : 김준서",
-                "연출 : 김준서",
-                "촬영 : 김준서 , 동료1",
-                "편집 : 김준서"
-              ],
-              "heading": "ETOOSINDIA Tablet Guide Video",
-              "detail": ""
-            },
-            {
               "id": "s1-edu-36",
               "type": "youtube",
               "youtube": "hgrFsmWjUqc",
@@ -908,36 +846,6 @@
               ],
               "heading": "ETOOSINDIA Lecture 50% Sale Promotion Video",
               "detail": "ETOOS INDIA 50% PR VIDEO (2015)"
-            },
-            {
-              "id": "s1-edu-37",
-              "type": "youtube",
-              "youtube": "im5tgkm5Msk",
-              "availability": "unavailable",
-              "caption": [
-                "ETOOSINDIA 파견 제작",
-                "기획 : 김준서",
-                "연출 : 김준서",
-                "촬영 : 김준서",
-                "편집 : 김준서"
-              ],
-              "heading": "ETOOSINDIA Webpage Guide Video",
-              "detail": ""
-            },
-            {
-              "id": "s1-edu-38",
-              "type": "youtube",
-              "youtube": "4W_eyTsKDNU",
-              "availability": "unavailable",
-              "caption": [
-                "ETOOSINDIA 파견 제작",
-                "기획 : 김준서",
-                "연출 : 김준서",
-                "촬영 : 김준서",
-                "편집 : 김준서"
-              ],
-              "heading": "ETOOSINDIA SmartLearningCenter PV",
-              "detail": ""
             },
             {
               "id": "s1-edu-39",
@@ -1477,33 +1385,6 @@
               "detail": "PUBG OFFICE WAR 회사 대항전 (Full VOD) | 배틀그라운드"
             },
             {
-              "id": "s2-game-42",
-              "type": "youtube",
-              "youtube": "1z1Iv_o9kWE",
-              "availability": "unavailable",
-              "caption": [],
-              "heading": "제목을 확인하지 못한 영상",
-              "detail": ""
-            },
-            {
-              "id": "s2-game-43",
-              "type": "youtube",
-              "youtube": "8pFr9_7SXs0",
-              "availability": "unavailable",
-              "caption": [],
-              "heading": "제목을 확인하지 못한 영상",
-              "detail": ""
-            },
-            {
-              "id": "s2-game-44",
-              "type": "youtube",
-              "youtube": "z-Cw50VY77Y",
-              "availability": "unavailable",
-              "caption": [],
-              "heading": "제목을 확인하지 못한 영상",
-              "detail": ""
-            },
-            {
               "id": "s2-game-45",
               "type": "youtube",
               "youtube": "nsUF5D1EGJw",
@@ -1599,33 +1480,6 @@
               "availability": "ok",
               "caption": [],
               "heading": "[로얄크라운] '로얄 대난투' – 1회차 경기(하이라이트)",
-              "detail": ""
-            },
-            {
-              "id": "s2-live-55",
-              "type": "youtube",
-              "youtube": "XkE28Nexxhs",
-              "availability": "missing",
-              "caption": [],
-              "heading": "제목을 확인하지 못한 영상",
-              "detail": ""
-            },
-            {
-              "id": "s2-live-56",
-              "type": "youtube",
-              "youtube": "BNXeFTvVK-g",
-              "availability": "missing",
-              "caption": [],
-              "heading": "제목을 확인하지 못한 영상",
-              "detail": ""
-            },
-            {
-              "id": "s2-live-57",
-              "type": "youtube",
-              "youtube": "wDtFjP_R0-I",
-              "availability": "missing",
-              "caption": [],
-              "heading": "제목을 확인하지 못한 영상",
               "detail": ""
             }
           ]

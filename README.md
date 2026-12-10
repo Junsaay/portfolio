@@ -30,7 +30,7 @@ npm run build
 }
 ```
 
-`youtube` 값은 주소 `https://www.youtube.com/watch?v=` 뒤의 아이디입니다. 캡션이 없으면 `caption`을 `[]`로 두면 됩니다. 유튜브에서 열리지 않는 영상이면 `availability`를 `"missing"`으로 두세요. 카드는 남고, 재생 창에는 열리지 않는다는 안내가 나옵니다.
+`youtube` 값은 주소 `https://www.youtube.com/watch?v=` 뒤의 아이디입니다. 캡션이 없으면 `caption`을 `[]`로 두면 됩니다. 지금 열리지 않는 영상은 사이트에 올리지 않고 `content/unavailable.json`에 모아 두었습니다. 다시 넣는 방법은 `UNAVAILABLE_VIDEOS.md`를 보세요.
 
 이미지나 외부 링크 카드는 `type`을 `"image"` 또는 `"link"`로 하고, `image`에 `webp`와 `fallback` 경로를 적습니다. 새 이미지는 `assets/images/`에 WebP와 JPEG(또는 PNG)를 함께 넣습니다.
 
