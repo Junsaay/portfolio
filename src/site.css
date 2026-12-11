@@ -708,6 +708,8 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 @media (max-width: 640px) {
   .stats { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
   .stats li { padding: 10px; }
+  .home-hero .eyebrow span { display: block; }
+  .home-hero .eyebrow .dash { display: none; }
   .stats b { font-size: 22px; }
   .stats span { font-size: 12px; }
   .grid.grid-home { grid-template-columns: 1fr; }

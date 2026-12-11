@@ -199,7 +199,7 @@ function countItems() {
 
 function indexPage() {
   const h = site.home;
-  const description = `${h.role}. ${h.lede}`;
+  const description = `${h.role}. ${h.lede.join(" ")}`;
   const stats = h.stats.map((s) => `<li><b>${esc(s.value)}</b><span>${esc(s.label)}</span></li>`).join("");
   const featured = h.featured.map((id) => {
     const { era, group, item } = findItem(id);
@@ -235,12 +235,12 @@ function indexPage() {
 
   const body = `  <section class="wrap hero home-hero" id="top">
     <div>
-      <div class="eyebrow">${esc(h.eyebrow)}</div>
+      <div class="eyebrow">${h.eyebrow.split(" — ").map((part) => `<span>${esc(part)}</span>`).join(`<span class="dash" aria-hidden="true"> — </span>`)}</div>
       <h1>${esc(site.profile.nameKo)}</h1>
       <p class="name-en">${esc(site.profile.nameEn)}</p>
       <p class="role">${esc(h.role)}</p>
       <p class="current"><span>현재</span>${h.current.map(esc).join("<br>")}</p>
-      <p class="lede">${esc(h.lede)}</p>
+      <p class="lede">${h.lede.map(esc).join("<br>")}</p>
       <ul class="stats">${stats}</ul>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#featured">대표작 보기</a>
