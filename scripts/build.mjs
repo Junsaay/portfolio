@@ -347,69 +347,94 @@ function worksPage() {
 }
 
 function aboutPage() {
-  const traits = site.traits.map((line) => `<li>${esc(line)}</li>`).join("");
-  const essays = site.essays.map((essay) => `<article class="essay" id="${esc(essay.id)}">
-    ${essay.kicker ? `<div class="mini">${esc(essay.kicker)}</div>` : ""}
+  const essays = site.essays.map((essay, i) => `<article class="principle" id="${esc(essay.id)}">
+    <div class="principle-no">${String(i + 1).padStart(2, "0")}</div>
     <h3>${esc(essay.title)}</h3>
-    ${essay.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}
+    <p class="principle-sum">${esc(essay.summary)}</p>
+    <details>
+      <summary>전문 읽기</summary>
+      ${essay.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}
+    </details>
   </article>`).join("");
-  const timeline = site.timeline.map((entry) => `<li>
-    <div class="year">${esc(entry.year)}</div>
-    <div>
-      ${entry.mark ? `<div class="mark">${esc(entry.mark)}</div>` : ""}
-      ${entry.items.map((item) => `<p>${esc(item)}</p>`).join("")}
-    </div>
-  </li>`).join("");
+
   const skills = site.skills.map((skill) => {
-    const levels = skill.levels.map((level) => `<div class="level"><b>${esc(level.name)}</b>${level.tools.map((tool) => `<span class="tool">${esc(tool)}</span>`).join("")}</div>`).join("");
+    const tools = skill.levels.map((level) => level.tools.map((tool) => `<span class="tool">${esc(tool)}</span>`).join("")).join("");
     const video = skill.video ? `<div class="skill-video">
       <button type="button" data-type="youtube" data-youtube="${esc(skill.video.youtube)}" data-availability="${esc(skill.video.availability)}" data-heading="${esc(skill.video.heading)}" data-detail="" data-caption="${esc(skill.video.caption)}">
         <span class="thumb">${picture(skill.video.image, "템플릿을 적용한 편집 화면", "")}<span class="play" aria-hidden="true"></span></span>
       </button>
       <p>${esc(skill.video.caption)}</p>
     </div>` : "";
-    return `<article class="skill" id="skill-${esc(skill.id)}">
-      <div><div class="skill-no">${esc(skill.no)}</div><h3>${esc(skill.title)}</h3></div>
+    return `<div class="skill-row" id="skill-${esc(skill.id)}">
+      <h3>${esc(skill.title)}</h3>
       <div>
-        ${skill.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}
-        <div class="levels">${levels}</div>
-        ${video}
+        <p class="skill-sum">${esc(skill.summary)}</p>
+        <div class="skill-tools">${tools}</div>
+        <details>
+          <summary>자세히</summary>
+          ${skill.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}
+          ${video}
+        </details>
       </div>
-    </article>`;
+    </div>`;
   }).join("");
 
-  const body = `  <section class="section page-top" id="about">
+  const traits = site.traits.map((line) => `<li>${esc(line)}</li>`).join("");
+  const row = (entry) => `<li>
+    <div class="year">${esc(entry.year)}</div>
+    <div>
+      ${entry.mark ? `<div class="mark">${esc(entry.mark)}</div>` : ""}
+      ${entry.items.map((item) => `<p>${esc(item)}</p>`).join("")}
+    </div>
+  </li>`;
+  const early = site.timeline.filter((entry) => Number(entry.year) < 2008).map(row).join("");
+  const career = site.timeline.filter((entry) => Number(entry.year) >= 2008).slice().reverse().map(row).join("");
+
+  const body = `  <section class="wrap about-hero page-top" id="about">
+    <div class="kicker">About</div>
+    <h1>“${esc(site.hero.quote)}”</h1>
+    <p class="lede">${esc(site.hero.quoteNote)}</p>
+    <div class="hero-actions">
+      <button class="btn btn-ghost" type="button" data-type="youtube" data-youtube="${esc(site.profile.introVideo.youtube)}" data-availability="${esc(site.profile.introVideo.availability)}" data-heading="${esc(site.profile.introVideo.heading)}" data-detail="" data-caption="브랜딩 인트로 영상입니다.">▶ Branding Intro</button>
+      <a class="btn btn-ghost" href="resume.html">한 장 이력서</a>
+    </div>
+  </section>
+
+  <section class="section" id="principles">
     <div class="wrap">
-      ${sectionHead("About", "소개", "")}
-      <p class="quote">“${esc(site.hero.quote)}”</p>
-      <p class="lede">${esc(site.hero.quoteNote)}</p>
-      <div class="hero-actions">
-        <button class="btn btn-ghost" type="button" data-type="youtube" data-youtube="${esc(site.profile.introVideo.youtube)}" data-availability="${esc(site.profile.introVideo.availability)}" data-heading="${esc(site.profile.introVideo.heading)}" data-detail="" data-caption="브랜딩 인트로 영상입니다.">Branding Intro 보기</button>
-      </div>
-      <p>${esc(site.traitsLead)}</p>
-      <ul class="traits">${traits}</ul>
-      <p class="signoff">${esc(site.traitsEnd)}</p>
-      <div class="essays">${essays}</div>
+      ${sectionHead("Principles", "일하는 방식", "")}
+      <div class="principles">${essays}</div>
     </div>
   </section>
 
   <section class="section" id="skills">
     <div class="wrap">
-      ${sectionHead("Jobskill", "다루는 일", "촬영, 편집, 연출, 템플릿, 라이브.")}
-      ${skills}
+      ${sectionHead("Jobskill", "다루는 일", "")}
+      <div class="skill-rows">${skills}</div>
+    </div>
+  </section>
+
+  <section class="section" id="person">
+    <div class="wrap">
+      ${sectionHead("Person", "이런 사람입니다", "")}
+      <ul class="keywords">${traits}</ul>
     </div>
   </section>
 
   <section class="section" id="path">
     <div class="wrap">
-      ${sectionHead("Path", "쉬지 않고 달려온 길", "")}
-      <ol class="timeline">${timeline}</ol>
+      ${sectionHead("Path", "쉬지 않고 달려온 길", "최근 순입니다.")}
+      <ol class="timeline">${career}</ol>
+      <details class="early">
+        <summary>그 전, 방송 현장 옆에서 자란 시절 (1993–2007)</summary>
+        <ol class="timeline">${early}</ol>
+      </details>
     </div>
   </section>`;
 
   return page({
     title: "소개 · 김준서 KIM JUNSEO",
-    description: "김준서의 자기소개, 일하는 방식, 다루는 일, 연보.",
+    description: "김준서의 일하는 방식, 다루는 일, 연보.",
     path: "/about.html",
     current: "about.html",
     body,
