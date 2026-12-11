@@ -1629,6 +1629,24 @@
               "heading": "NACS is coming!",
               "detail": "0:44 · 조회 2.5천",
               "series": "NACS"
+            },
+            {
+              "id": "s25-stills-05",
+              "type": "youtube",
+              "youtube": "-WzzHePmhwo",
+              "availability": "ok",
+              "heading": "AI Water Charger",
+              "detail": "",
+              "caption": []
+            },
+            {
+              "id": "s25-stills-06",
+              "type": "youtube",
+              "youtube": "FT9bey1VofM",
+              "availability": "ok",
+              "heading": "워터, 어떻게 충전하나요?",
+              "detail": "",
+              "caption": []
             }
           ]
         },
@@ -1875,172 +1893,6 @@
               "caption": [],
               "heading": "우리만 몰랐던 중국 전기차의 본 모습, 2025 상하이 모터쇼",
               "detail": ""
-            }
-          ]
-        },
-        {
-          "id": "stills",
-          "label": "스틸",
-          "original": "aboutus",
-          "note": "본문의 ‘존재’에 연결되어 있던, 메뉴에는 없는 갤러리입니다. 개별 캡션은 원본에 없었습니다.",
-          "items": [
-            {
-              "id": "s25-stills-01",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-01.webp",
-                "fallback": "assets/images/still-01.jpg",
-                "width": 1600,
-                "height": 1068
-              }
-            },
-            {
-              "id": "s25-stills-02",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-02.webp",
-                "fallback": "assets/images/still-02.jpg",
-                "width": 1280,
-                "height": 854
-              }
-            },
-            {
-              "id": "s25-stills-03",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-03.webp",
-                "fallback": "assets/images/still-03.jpg",
-                "width": 1280,
-                "height": 854
-              }
-            },
-            {
-              "id": "s25-stills-04",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-04.webp",
-                "fallback": "assets/images/still-04.jpg",
-                "width": 1600,
-                "height": 1068
-              }
-            },
-            {
-              "id": "s25-stills-05",
-              "type": "youtube",
-              "youtube": "-WzzHePmhwo",
-              "availability": "ok",
-              "heading": "AI Water Charger",
-              "detail": "",
-              "caption": []
-            },
-            {
-              "id": "s25-stills-06",
-              "type": "youtube",
-              "youtube": "FT9bey1VofM",
-              "availability": "ok",
-              "heading": "워터, 어떻게 충전하나요?",
-              "detail": "",
-              "caption": []
-            },
-            {
-              "id": "s25-stills-07",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-05.webp",
-                "fallback": "assets/images/still-05.jpg",
-                "width": 1600,
-                "height": 900
-              }
-            },
-            {
-              "id": "s25-stills-08",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-06.webp",
-                "fallback": "assets/images/still-06.jpg",
-                "width": 1600,
-                "height": 900
-              }
-            },
-            {
-              "id": "s25-stills-09",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-07.webp",
-                "fallback": "assets/images/still-07.jpg",
-                "width": 726,
-                "height": 400
-              }
-            },
-            {
-              "id": "s25-stills-10",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-08.webp",
-                "fallback": "assets/images/still-08.jpg",
-                "width": 683,
-                "height": 512
-              }
-            },
-            {
-              "id": "s25-stills-11",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-09.webp",
-                "fallback": "assets/images/still-09.jpg",
-                "width": 966,
-                "height": 544
-              }
-            },
-            {
-              "id": "s25-stills-12",
-              "type": "image",
-              "heading": "스틸",
-              "detail": "",
-              "caption": [],
-              "alt": "메뉴에 없던 갤러리의 스틸",
-              "image": {
-                "webp": "assets/images/still-10.webp",
-                "fallback": "assets/images/still-10.jpg",
-                "width": 620,
-                "height": 828
-              }
             }
           ]
         }

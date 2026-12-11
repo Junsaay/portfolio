@@ -381,7 +381,7 @@ function aboutPage() {
   const body = `  <section class="section page-top" id="about">
     <div class="wrap">
       ${sectionHead("About", "소개", "")}
-      <p class="quote">“${esc(site.hero.quote).replace(esc("존재"), `<a href="works.html#presence">존재</a>`)}”</p>
+      <p class="quote">“${esc(site.hero.quote)}”</p>
       <p class="lede">${esc(site.hero.quoteNote)}</p>
       <div class="hero-actions">
         <button class="btn btn-ghost" type="button" data-type="youtube" data-youtube="${esc(site.profile.introVideo.youtube)}" data-availability="${esc(site.profile.introVideo.availability)}" data-heading="${esc(site.profile.introVideo.heading)}" data-detail="" data-caption="브랜딩 인트로 영상입니다.">Branding Intro 보기</button>
