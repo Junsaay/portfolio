@@ -206,14 +206,20 @@ function indexPage() {
     return card(era, group, item);
   }).join("");
   const s25 = site.eras.find((era) => era.channel);
-  const career = h.career.map((c) => `<li class="career-row">
+  const r = site.resume;
+  const career = r.career.map((c) => `<li class="career-row">
       <div class="career-period">${esc(c.period)}</div>
       <div>
-        <h3>${esc(c.title)}</h3>
+        <h3>${esc(c.company)}</h3>
+        <p class="career-title">${esc(c.title)}</p>
         <ul>${c.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
-        <a class="more" href="works.html#era-${esc(c.era)}">이 시기 작업 보기 →</a>
       </div>
     </li>`).join("");
+  const facts = `<div class="facts">
+        <div><span>학력</span>${r.education.map((e) => `<p>${esc(e.school)} ${esc(e.major)} <small>${esc(e.period)}</small></p>`).join("")}</div>
+        <div><span>수상</span>${r.awards.map((a) => `<p>${esc(a.name)} <small>${esc(a.year)}</small></p>`).join("")}</div>
+        <div><span>자격</span><p>${r.certs.map(esc).join(" · ")}</p></div>
+      </div>`;
   const skills = site.skills.map((s) => `<a class="skill-chip" href="about.html#skill-${esc(s.id)}">${esc(s.title)}</a>`).join("");
 
   const person = {
@@ -233,6 +239,7 @@ function indexPage() {
       <h1>${esc(site.profile.nameKo)}</h1>
       <p class="name-en">${esc(site.profile.nameEn)}</p>
       <p class="role">${esc(h.role)}</p>
+      <p class="current">${esc(h.current)}</p>
       <p class="lede">${esc(h.lede)}</p>
       <ul class="stats">${stats}</ul>
       <div class="hero-actions">
@@ -259,8 +266,9 @@ function indexPage() {
 
   <section class="section" id="career">
     <div class="wrap">
-      ${sectionHead("Career", "경력", "")}
+      ${sectionHead("Career", "경력", `총 ${r.total}. 최근 순입니다.`)}
       <ol class="career">${career}</ol>
+      ${facts}
       <div class="skill-strip">
         <span>다루는 일</span>
         ${skills}
@@ -409,8 +417,8 @@ function aboutPage() {
 }
 
 function resumePage() {
-  const description = "김준서 한 장 이력서. 15년간 영상과 모션 콘텐츠를 제작해 온 기록.";
-  const career = site.timeline.filter((entry) => Number(entry.year) >= 2008);
+  const r = site.resume;
+  const description = `김준서 이력서. ${r.headline}. 콘텐츠 제작 경력 ${r.total}.`;
   return `${head({ title: "김준서 이력서 · KIM JUNSEO", description, path: "/resume.html" })}
 <body class="resume">
 ${nav("resume.html")}
@@ -418,29 +426,27 @@ ${nav("resume.html")}
   <div class="kicker">Resume</div>
   <h1>${esc(site.profile.nameKo)}</h1>
   <p class="name-en">${esc(site.profile.nameEn)}</p>
-  <p>15년간 동적인 것을 제작해 왔습니다. 당장 필요한 때에, 꼭 필요한 곳에, 필요한 존재로 쓰이고 싶습니다.</p>
+  <p><strong>${esc(r.headline)}</strong><br>Brite Energy Partners 전기차 충전사업부문 · ${esc(site.home.current)}</p>
   <div class="row-contact">
     <a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a>
     <a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a>
-    <span>${esc(site.profile.address)}</span>
   </div>
   <p class="no-print"><button class="btn btn-primary" type="button" onclick="window.print()">인쇄</button> <a class="btn btn-ghost" href="index.html">포트폴리오</a></p>
-  <h2>다루는 일</h2>
+  <h2>경력 · 총 ${esc(r.total)}</h2>
   <ul>
-    ${site.skills.map((skill) => `<li><strong>${esc(skill.title)}.</strong> ${skill.levels.map((level) => `${esc(level.name)} ${level.tools.map(esc).join(", ")}`).join(" · ")}</li>`).join("")}
+    ${r.career.map((c) => `<li><strong>${esc(c.period)} · ${esc(c.company)}</strong><br>${esc(c.title)}. ${c.points.map(esc).join(" / ")}</li>`).join("")}
   </ul>
-  <h2>일의 기록</h2>
+  <h2>학력</h2>
   <ul>
-    ${career.map((entry) => `<li><strong>${esc(entry.year)}${entry.mark ? " · " + esc(entry.mark) : ""}.</strong> ${entry.items.map(esc).join(" ")}</li>`).join("")}
+    ${r.education.map((e) => `<li><strong>${esc(e.period)}</strong> ${esc(e.school)} ${esc(e.major)}</li>`).join("")}
   </ul>
-  <h2>작업에서 확인할 수 있는 것</h2>
+  <h2>수상 · 자격</h2>
   <ul>
-    <li>뮤직비디오, 예능·음악 콘텐츠, 서울시 홍보 영상, 교육 영상, 콘테스트 수상작.</li>
-    <li>뉴미디어 인터뷰·강연. 템플릿으로 반복 제작을 줄인 채널 운영.</li>
-    <li>게임 영상팀 LEAD, 라이브와 e스포츠, 뉴욕 원격 TVC.</li>
-    <li>전기차 충전 브랜드의 프로덕트 영상, 오너 인터뷰, 다큐멘터리, 거점 PR.</li>
+    ${r.awards.map((a) => `<li><strong>${esc(a.year)}</strong> ${esc(a.name)}</li>`).join("")}
+    <li>${r.certs.map(esc).join(" · ")}</li>
   </ul>
-  <p>성장 과정의 앞부분은 포트폴리오 연보에 있습니다. 숫자는 그곳에 적어 둔 것만 옮겼습니다.</p>
+  <h2>다루는 도구</h2>
+  <p>${r.tools.map(esc).join(" · ")}</p>
 </main>
 ${footer()}
 <script src="assets/site.js"></script>
