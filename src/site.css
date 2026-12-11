@@ -630,7 +630,8 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
   line-height: 1.4;
   margin: 0 0 12px;
 }
-.current { color: var(--text); margin: 0 0 10px; font-size: 16px; }
+.current { color: var(--text); margin: 0 0 14px; font-size: 16px; line-height: 1.55; }
+.current span { display: block; color: var(--accent); font-size: 13px; font-weight: 650; letter-spacing: 0.08em; margin-bottom: 2px; }
 .career-title { color: var(--text); margin: -4px 0 8px; font-size: 15px; }
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
 .facts span { display: block; color: var(--faint); font-size: 13px; letter-spacing: 0.08em; margin-bottom: 6px; }

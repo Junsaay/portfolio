@@ -239,7 +239,7 @@ function indexPage() {
       <h1>${esc(site.profile.nameKo)}</h1>
       <p class="name-en">${esc(site.profile.nameEn)}</p>
       <p class="role">${esc(h.role)}</p>
-      <p class="current">${esc(h.current)}</p>
+      <p class="current"><span>현재</span>${h.current.map(esc).join("<br>")}</p>
       <p class="lede">${esc(h.lede)}</p>
       <ul class="stats">${stats}</ul>
       <div class="hero-actions">
@@ -451,7 +451,7 @@ ${nav("resume.html")}
   <div class="kicker">Resume</div>
   <h1>${esc(site.profile.nameKo)}</h1>
   <p class="name-en">${esc(site.profile.nameEn)}</p>
-  <p><strong>${esc(r.headline)}</strong><br>Brite Energy Partners 전기차 충전사업부문 · ${esc(site.home.current)}</p>
+  <p><strong>${esc(r.headline)}</strong><br>${site.home.current.map(esc).join(" ")}</p>
   <div class="row-contact">
     <a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a>
     <a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a>
