@@ -1,10 +1,16 @@
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
 const site = JSON.parse(await readFile(join(root, "content", "site.json"), "utf8"));
+const version = createHash("sha1")
+  .update(await readFile(join(root, "src", "site.css")))
+  .update(await readFile(join(root, "src", "site.js")))
+  .digest("hex")
+  .slice(0, 8);
 
 function esc(value) {
   return String(value ?? "").replace(/[&<>"']/g, (char) => ({
@@ -56,7 +62,7 @@ ${baseScript}
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch.png">
 <link rel="stylesheet" href="assets/fonts/pretendard.css">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=${version}">
 </head>`;
 }
 
@@ -139,7 +145,7 @@ ${body}
 ${footer()}
 ${lightbox}
 ${extra}
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=${version}"></script>
 </body>
 </html>
 `;
@@ -480,7 +486,7 @@ ${nav("resume.html")}
   <p>${r.tools.map(esc).join(" · ")}</p>
 </main>
 ${footer()}
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=${version}"></script>
 </body>
 </html>`;
 }
@@ -497,7 +503,7 @@ ${nav("")}
   <p><a class="btn btn-primary" href="index.html">포트폴리오로</a></p>
 </main>
 ${footer()}
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=${version}"></script>
 </body>
 </html>`;
 }
