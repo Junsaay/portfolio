@@ -257,11 +257,12 @@ function indexPage() {
 
   <section class="section" id="featured">
     <div class="wrap">
-      ${sectionHead("Featured", "대표작", "썸네일을 누르면 바로 재생됩니다.")}
-      <h3 class="featured-label">현재 · 워터(WATER)</h3>
+      ${sectionHead("Now · WATER", "현재 대표작", "워터(WATER) 마케팅팀에서 기획·연출한 콘텐츠입니다. 썸네일을 누르면 바로 재생됩니다.")}
       <div class="grid grid-now">${featuredNow}</div>
-      <h3 class="featured-label">이전 대표작</h3>
-      <div class="grid grid-past">${featuredPast}</div>
+      <div class="featured-past">
+        ${sectionHead("Before", "이전 대표작", "라인게임즈, 로커스(sellev.), HanaProduction 시절 작업입니다.")}
+        <div class="grid grid-past">${featuredPast}</div>
+      </div>
       <div class="featured-actions">
         <a class="btn btn-primary" href="works.html">전체 작업 ${countItems()}개 보기 →</a>
         ${s25 ? `<a class="btn btn-ghost" href="${esc(s25.channel.url)}" target="_blank" rel="noopener">${esc(s25.channel.label)} ↗</a>` : ""}

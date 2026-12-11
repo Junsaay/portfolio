@@ -670,7 +670,7 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 .grid-home .card:first-child .card-title { font-size: clamp(20px, 2.2vw, 28px); }
 .grid-home .card-kicker { color: var(--accent); font-weight: 650; }
 .featured-label { font-size: 15px; color: var(--muted); font-weight: 600; letter-spacing: 0; margin: 8px 0 14px; }
-.grid-now + .featured-label { margin-top: 36px; }
+.featured-past { margin-top: 64px; }
 .grid.grid-now { grid-template-columns: 2fr 1fr; grid-template-rows: auto auto; gap: 20px; }
 .grid-now .card:first-child { grid-row: span 2; }
 .grid-now .card:first-child .card-title { font-size: clamp(20px, 2.2vw, 28px); }
