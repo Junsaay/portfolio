@@ -98,7 +98,7 @@ function picture(image, alt, attrs = "") {
 }
 
 function card(era, group, item) {
-  const bits = [group.label, item.heading, item.detail, ...(item.caption || [])].filter(Boolean);
+  const bits = [group.label, item.series, item.heading, item.detail, ...(item.caption || [])].filter(Boolean);
   const caption = (item.caption || []).join(" ");
   const thumb = item.type === "youtube"
     ? `<span class="thumb"><img src="https://i.ytimg.com/vi/${esc(item.youtube)}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/thumb-fallback.svg'"><span class="play" aria-hidden="true"></span>${item.availability === "ok" ? "" : `<span class="badge">현재 재생 불가</span>`}</span>`
@@ -106,7 +106,7 @@ function card(era, group, item) {
   return `<button class="card" type="button" data-era="${esc(era.id)}" data-group="${esc(group.id)}" data-type="${esc(item.type)}" data-youtube="${esc(item.youtube || "")}" data-availability="${esc(item.availability || "ok")}" data-href="${esc(item.href || "")}" data-heading="${esc(item.heading)}" data-detail="${esc(item.detail || "")}" data-caption="${esc(caption)}" data-q="${esc(bits.join(" "))}">
   ${thumb}
   <span class="card-body">
-    <span class="card-kicker">${esc(group.label)}</span>
+    <span class="card-kicker">${esc(item.series || group.label)}</span>
     <span class="card-title">${esc(item.heading)}</span>
     ${item.detail ? `<span class="card-detail">${esc(item.detail)}</span>` : ""}
     ${caption ? `<span class="card-caption">${esc(caption)}</span>` : ""}
@@ -162,13 +162,14 @@ function indexPage() {
     const groups = era.groups.map((group) => `<div class="group" data-group-block="${esc(group.id)}"${group.id === "stills" ? ` id="presence"` : ""}>
       <h3>${esc(group.label)}</h3>
       ${group.note ? `<p class="group-note">${esc(group.note)}</p>` : ""}
-      <div class="grid">${group.items.map((item) => card(era, group, item)).join("")}</div>
+      <div class="grid${group.layout === "feature" ? " grid-feature" : ""}">${group.items.map((item) => card(era, group, item)).join("")}</div>
     </div>`).join("");
     return `<section class="era" data-era-block="${esc(era.id)}" id="era-${esc(era.id)}">
       <div class="era-head">
         <div class="kicker">${esc(era.kicker)} · ${esc(era.label)}</div>
         <h2>${esc(era.title)}</h2>
         <p class="sub">${esc(era.summary)}</p>
+        ${era.channel ? `<a class="btn btn-primary era-channel" href="${esc(era.channel.url)}" target="_blank" rel="noopener">${esc(era.channel.label)} <span aria-hidden="true">→</span></a>` : ""}
       </div>
       ${groups}
     </section>`;

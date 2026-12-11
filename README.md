@@ -30,6 +30,8 @@ npm run build
 }
 ```
 
+2024– 시기의 `series` 그룹은 `"layout": "feature"`로 큰 카드로 보입니다. 첫 카드가 가로 전체를 차지합니다. 카드 위 작은 글씨는 항목의 `series` 값(없으면 그룹 이름)입니다. 시즌 상단 채널 버튼은 해당 시기의 `channel.url`을 씁니다.
+
 `youtube` 값은 주소 `https://www.youtube.com/watch?v=` 뒤의 아이디입니다. 캡션이 없으면 `caption`을 `[]`로 두면 됩니다. 지금 열리지 않는 영상은 사이트에 올리지 않고 `content/unavailable.json`에 모아 두었습니다. 다시 넣는 방법은 `UNAVAILABLE_VIDEOS.md`를 보세요.
 
 이미지나 외부 링크 카드는 `type`을 `"image"` 또는 `"link"`로 하고, `image`에 `webp`와 `fallback` 경로를 적습니다. 새 이미지는 `assets/images/`에 WebP와 JPEG(또는 PNG)를 함께 넣습니다.

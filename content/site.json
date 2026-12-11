@@ -1507,24 +1507,74 @@
       "id": "s25",
       "label": "2024–",
       "kicker": "SEASON 2.5",
-      "title": "미래산업에 대비하기, AI",
-      "summary": "BRITE ENERGY PARTNERS 전기차 충전 사업 부문. 인하우스에서 브랜드 영상을 만듭니다.",
+      "title": "전기차 충전 브랜드 워터(WATER)의 채널을 만듭니다",
+      "summary": "Brite Energy Partners 전기차 충전사업부문 워터(WATER). 유튜브 채널의 시리즈 기획부터 촬영·편집까지 인하우스로 만듭니다.",
       "groups": [
         {
-          "id": "product",
-          "label": "프로덕트",
-          "original": "Product Video",
-          "note": "인하우스 제작. 원문 표기: Created in-house.",
+          "id": "series",
+          "label": "대표 시리즈",
+          "original": "Signature Series",
+          "note": "기획·촬영·편집 인하우스 제작. 워터 채널의 롱폼 시리즈입니다.",
+          "layout": "feature",
           "items": [
             {
-              "id": "s25-product-01",
+              "id": "s25-series-water-tribe-yn3F",
               "type": "youtube",
-              "youtube": "0gK1q6UpmVM",
+              "youtube": "yn3FxH51XjU",
               "availability": "ok",
               "caption": [],
-              "heading": "⚡ 버튼 하나만 누르면 충전 시작. 더 간편해진 전기차 급속 충전, 워터 🌊",
-              "detail": ""
+              "heading": "죽어도 내연차로 못 돌아가는 이유",
+              "detail": "10:43 · 조회 1.7만 · 전기차 오너 5인의 롱폼 토크",
+              "series": "WATER TRIBE"
             },
+            {
+              "id": "s25-series-i-am-groot-rmB8",
+              "type": "youtube",
+              "youtube": "rmB8h8haJRk",
+              "availability": "ok",
+              "caption": [],
+              "heading": "전기차 충전소 굳이 왜 이렇게 만들까?",
+              "detail": "11:28 · 조회 1.5만 · 워터 목재 캐노피 다큐멘터리",
+              "series": "I AM GROOT"
+            },
+            {
+              "id": "s25-series-sound-of-waves-Byv8",
+              "type": "youtube",
+              "youtube": "Byv80OIv8bw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "전기차를 선택한 이유?",
+              "detail": "11:23 · 조회 2.9만 · 더블닷 박형신 대표 인터뷰",
+              "series": "SOUND OF WAVES"
+            },
+            {
+              "id": "s25-series-sound-of-waves-3V6Y",
+              "type": "youtube",
+              "youtube": "3V6Y4zfLDlg",
+              "availability": "ok",
+              "caption": [],
+              "heading": "돌연 사라진 개그맨 김시덕이 전기차를 타는 이유",
+              "detail": "9:59 · 조회 7천 · 개그맨 김시덕 인터뷰",
+              "series": "SOUND OF WAVES"
+            },
+            {
+              "id": "s25-series-waterview-wZ1b",
+              "type": "youtube",
+              "youtube": "wZ1bxLxjbVI",
+              "availability": "ok",
+              "caption": [],
+              "heading": "왜 클래식카를 전기차로 개조해요? #전기차컨버전",
+              "detail": "7:43 · 조회 1.4만 · 클래식카 전기차 컨버전",
+              "series": "WATERVIEW"
+            }
+          ]
+        },
+        {
+          "id": "product",
+          "label": "브랜드 필름",
+          "original": "Brand Film",
+          "note": "인하우스 제작. 서비스 기능을 짧고 선명하게 보여주는 영상입니다.",
+          "items": [
             {
               "id": "s25-product-02",
               "type": "youtube",
@@ -1532,25 +1582,8 @@
               "availability": "ok",
               "caption": [],
               "heading": "뭐? 전기차 충전, 3초?",
-              "detail": ""
-            },
-            {
-              "id": "s25-product-03",
-              "type": "youtube",
-              "youtube": "jNWAeDenmyw",
-              "availability": "ok",
-              "caption": [],
-              "heading": "더 스마트해진 Water 앱: 잠금화면에서 충전 현황을 한눈에!",
-              "detail": ""
-            },
-            {
-              "id": "s25-product-04",
-              "type": "youtube",
-              "youtube": "e3Lz_ACeD8c",
-              "availability": "ok",
-              "caption": [],
-              "heading": "NACS is coming!",
-              "detail": ""
+              "detail": "0:16 · 조회 18만",
+              "series": "3초 충전"
             },
             {
               "id": "s25-product-05",
@@ -1559,24 +1592,38 @@
               "availability": "ok",
               "caption": [],
               "heading": "웰컴 테슬라 ⚡워터, 국내 최초 테슬라 충전기 도로공사 휴게소 도입!",
-              "detail": ""
-            }
-          ]
-        },
-        {
-          "id": "trip",
-          "label": "출장",
-          "original": "Business Trip",
-          "note": "Shanghai. Shanghai Auto Show 2025.",
-          "items": [
+              "detail": "1:31 · 조회 1.5만",
+              "series": "웰컴 테슬라"
+            },
             {
-              "id": "s25-trip-06",
+              "id": "s25-product-01",
               "type": "youtube",
-              "youtube": "TJvqupXXMek",
+              "youtube": "0gK1q6UpmVM",
               "availability": "ok",
               "caption": [],
-              "heading": "우리만 몰랐던 중국 전기차의 본 모습, 2025 상하이 모터쇼",
-              "detail": ""
+              "heading": "⚡ 버튼 하나만 누르면 충전 시작. 더 간편해진 전기차 급속 충전, 워터 🌊",
+              "detail": "0:31 · 조회 2만",
+              "series": "Connect, Choose, Charge."
+            },
+            {
+              "id": "s25-product-03",
+              "type": "youtube",
+              "youtube": "jNWAeDenmyw",
+              "availability": "ok",
+              "caption": [],
+              "heading": "더 스마트해진 Water 앱: 잠금화면에서 충전 현황을 한눈에!",
+              "detail": "1:00 · 조회 2.5천",
+              "series": "앱 위젯"
+            },
+            {
+              "id": "s25-product-04",
+              "type": "youtube",
+              "youtube": "e3Lz_ACeD8c",
+              "availability": "ok",
+              "caption": [],
+              "heading": "NACS is coming!",
+              "detail": "0:44 · 조회 2.5천",
+              "series": "NACS"
             }
           ]
         },
@@ -1586,15 +1633,6 @@
           "original": "Long-form Documentary",
           "note": "인하우스 제작.",
           "items": [
-            {
-              "id": "s25-documentary-07",
-              "type": "youtube",
-              "youtube": "yn3FxH51XjU",
-              "availability": "ok",
-              "caption": [],
-              "heading": "죽어도 내연차로 못 돌아가는 이유",
-              "detail": ""
-            },
             {
               "id": "s25-documentary-08",
               "type": "youtube",
@@ -1612,15 +1650,6 @@
               "caption": [],
               "heading": "“죽어도 다시 내연차 안 갑니다” 전기차 오너들의 진짜 결론 ☝🏼",
               "detail": ""
-            },
-            {
-              "id": "s25-documentary-10",
-              "type": "youtube",
-              "youtube": "rmB8h8haJRk",
-              "availability": "ok",
-              "caption": [],
-              "heading": "전기차 충전소 굳이 왜 이렇게 만들까?",
-              "detail": ""
             }
           ]
         },
@@ -1631,30 +1660,12 @@
           "note": "인하우스 제작.",
           "items": [
             {
-              "id": "s25-interview-11",
-              "type": "youtube",
-              "youtube": "Byv80OIv8bw",
-              "availability": "ok",
-              "caption": [],
-              "heading": "전기차를 선택한 이유?",
-              "detail": ""
-            },
-            {
               "id": "s25-interview-12",
               "type": "youtube",
               "youtube": "ikX_kRn2CG4",
               "availability": "ok",
               "caption": [],
               "heading": "꾸준해라, 버텨라.",
-              "detail": ""
-            },
-            {
-              "id": "s25-interview-13",
-              "type": "youtube",
-              "youtube": "3V6Y4zfLDlg",
-              "availability": "ok",
-              "caption": [],
-              "heading": "돌연 사라진 개그맨 김시덕이 전기차를 타는 이유",
               "detail": ""
             },
             {
@@ -1691,15 +1702,6 @@
               "availability": "ok",
               "caption": [],
               "heading": "테슬라 1,000대로 선보인 ‘한테타’ 님의 비밀: 전기차를 향한 열정과 이유",
-              "detail": ""
-            },
-            {
-              "id": "s25-interview-18",
-              "type": "youtube",
-              "youtube": "wZ1bxLxjbVI",
-              "availability": "ok",
-              "caption": [],
-              "heading": "왜 클래식카를 전기차로 개조해요? #전기차컨버전",
               "detail": ""
             },
             {
@@ -1850,6 +1852,23 @@
               "availability": "ok",
               "caption": [],
               "heading": "EV TREND KOREA 2025 대한민국 올해의 충전사 ‘워터’ – 환경부 장관상 수상! - 본편",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "id": "trip",
+          "label": "출장",
+          "original": "Business Trip",
+          "note": "Shanghai. Shanghai Auto Show 2025.",
+          "items": [
+            {
+              "id": "s25-trip-06",
+              "type": "youtube",
+              "youtube": "TJvqupXXMek",
+              "availability": "ok",
+              "caption": [],
+              "heading": "우리만 몰랐던 중국 전기차의 본 모습, 2025 상하이 모터쇼",
               "detail": ""
             }
           ]
@@ -2020,7 +2039,12 @@
             }
           ]
         }
-      ]
+      ],
+      "channel": {
+        "url": "https://www.youtube.com/@watercharging",
+        "label": "워터 유튜브 채널 전체 보기",
+        "handle": "@watercharging"
+      }
     }
   ],
   "footerNote": "본 사이트는 개인 포트폴리오이며 상업적 목적이 아닙니다. 사용된 일부 이미지와 글꼴에는 별도의 출처가 있습니다."

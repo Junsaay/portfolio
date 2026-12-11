@@ -435,6 +435,13 @@ h1, h2, h3, h4 { font-weight: 650; letter-spacing: -0.03em; line-height: 1.25; m
   color: var(--muted);
   margin-top: 6px;
 }
+.era-channel { margin-top: 18px; }
+.grid.grid-feature { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.grid-feature .card:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.6fr 1fr; align-items: stretch; }
+.grid-feature .card:first-child .card-body { align-content: end; padding: 24px 26px 26px; gap: 8px; }
+.grid-feature .card:first-child .card-title { font-size: clamp(22px, 2.4vw, 30px); -webkit-line-clamp: 3; }
+.grid-feature .card-title { font-size: 18px; }
+.grid-feature .card-kicker { color: var(--accent); font-weight: 650; }
 .group { margin: 28px 0 8px; }
 .group h3 { font-size: 22px; }
 .group-note { color: var(--muted); margin: 6px 0 14px; font-size: 15px; }
@@ -639,7 +646,9 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .wrap, .nav-inner { width: min(var(--wrap), calc(100% - 28px)); }
-  .grid { grid-template-columns: 1fr; }
+  .grid, .grid.grid-feature { grid-template-columns: 1fr; }
+  .grid-feature .card:first-child { display: flex; }
+  .grid-feature .card:first-child .card-body { padding: 12px 14px 16px; }
   .section { padding: 56px 0; }
   .work-meta { align-items: stretch; }
   .work-meta label { flex-direction: column; align-items: stretch; }
