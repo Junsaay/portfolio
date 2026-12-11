@@ -476,8 +476,8 @@
       "id": "s1",
       "label": "~2016",
       "kicker": "SEASON 1",
-      "title": "기본기와 경험 쌓기",
-      "summary": "2016년 이전. 촬영, 연출, 편집의 기본기를 쌓던 시기입니다.",
+      "title": "방송 · 엔터테인먼트 · 교육",
+      "summary": "델미디어, HanaProduction, 이투스교육. 조연출로 시작해 촬영·연출·편집의 기본기를 쌓은 시기입니다.",
       "groups": [
         {
           "id": "contents",
@@ -807,7 +807,7 @@
           "id": "edu",
           "label": "교육",
           "original": "EDU",
-          "note": "유료 교육 영상은 업로드할 수 없습니다. 26개월 근속하며 100여 편을 제작했습니다.",
+          "note": "이투스교육 재직 중 100여 편을 제작했습니다. 유료 강의 영상은 공개할 수 없어 일부만 올립니다.",
           "items": [
             {
               "id": "s1-edu-31",
@@ -928,14 +928,14 @@
       "id": "s2",
       "label": "2016–2023",
       "kicker": "SEASON 2",
-      "title": "기본기와 경험을 능력으로 발휘",
-      "summary": "2016년부터 2023년. 뉴미디어, 게임, 라이브로 역할을 넓힌 시기입니다.",
+      "title": "브랜디드 · 게임 · 라이브",
+      "summary": "로커스(sellev.), 셀레브, 라인게임즈. 실장과 팀장으로 조직과 제작을 함께 이끈 시기입니다.",
       "groups": [
         {
           "id": "tvc",
           "label": "TVC",
           "original": "TVC",
-          "note": "비공식 클립입니다. 원문 표기: Unofficial Clip.",
+          "note": "라인게임즈 「언디셈버」 해외 로케 TVC. 뉴욕 현지 제작팀과 원격으로 연출하고 외주를 총괄했습니다.",
           "items": [
             {
               "id": "s2-tvc-01",
@@ -1023,7 +1023,7 @@
           "id": "newmedia",
           "label": "뉴미디어",
           "original": "NEWMEDIA CONTENTS",
-          "note": "전체 콘텐츠의 90%에 템플릿을 사용했습니다. 현재도 해당 채널 콘텐츠에 그 템플릿이 쓰이고 있습니다. 약 300여 편 이상.",
+          "note": "로커스(sellev.)에서 300여 편을 제작했습니다. 직접 만든 템플릿을 전체 콘텐츠의 90%에 적용했고, 지금도 해당 채널에서 쓰이고 있습니다.",
           "items": [
             {
               "id": "s2-newmedia-08",
@@ -1488,7 +1488,7 @@
           "id": "live",
           "label": "라이브",
           "original": "LIVE (+E SPORTS)",
-          "note": "세팅, 제작, 진행, 후작업 전체를 총괄했습니다.",
+          "note": "라인게임즈 사내 최초 라이브 대회. 세팅부터 송출, 후작업까지 총괄했습니다.",
           "items": [
             {
               "id": "s2-live-54",
@@ -1505,7 +1505,7 @@
           "id": "etc",
           "label": "기타",
           "original": "ETC",
-          "note": "출연.",
+          "note": "직접 출연한 콘텐츠입니다.",
           "items": [
             {
               "id": "s2-etc-58",
@@ -1524,14 +1524,14 @@
       "id": "s25",
       "label": "2023–",
       "kicker": "SEASON 2.5",
-      "title": "전기차 충전 브랜드 워터(WATER)의 채널을 만듭니다",
-      "summary": "Brite Energy Partners 전기차 충전사업부문 워터(WATER). 유튜브 채널의 시리즈 기획부터 촬영·편집까지 인하우스로 만듭니다.",
+      "title": "워터(WATER) 영상 콘텐츠 PD",
+      "summary": "브라이트에너지파트너스의 전기차 사업부문 워터(WATER). 마케팅팀에서 유튜브 채널의 시리즈를 기획부터 편집까지 만듭니다.",
       "groups": [
         {
           "id": "series",
           "label": "대표 시리즈",
           "original": "Signature Series",
-          "note": "기획·촬영·편집 인하우스 제작. 워터 채널의 롱폼 시리즈입니다.",
+          "note": "워터 채널의 롱폼 시리즈입니다.",
           "layout": "feature",
           "items": [
             {
@@ -1590,7 +1590,7 @@
           "id": "product",
           "label": "브랜드 필름",
           "original": "Brand Film",
-          "note": "인하우스 제작. 서비스 기능을 짧고 선명하게 보여주는 영상입니다.",
+          "note": "서비스 기능을 짧고 선명하게 보여주는 영상입니다.",
           "items": [
             {
               "id": "s25-product-02",
@@ -1666,7 +1666,7 @@
           "id": "documentary",
           "label": "롱폼 다큐멘터리",
           "original": "Long-form Documentary",
-          "note": "인하우스 제작.",
+          "note": "",
           "items": [
             {
               "id": "s25-documentary-08",
@@ -1692,7 +1692,7 @@
           "id": "interview",
           "label": "오너 인터뷰",
           "original": "EV OWNER INTERVIEW",
-          "note": "인하우스 제작.",
+          "note": "",
           "items": [
             {
               "id": "s25-interview-12",
@@ -1754,7 +1754,7 @@
           "id": "landmark",
           "label": "랜드마크 PR",
           "original": "LANDMARK PR",
-          "note": "인하우스 제작.",
+          "note": "",
           "items": [
             {
               "id": "s25-landmark-20",
@@ -1852,7 +1852,7 @@
           "id": "collab",
           "label": "협업",
           "original": "Collaboration",
-          "note": "인하우스 제작.",
+          "note": "",
           "items": [
             {
               "id": "s25-collab-30",
@@ -1869,7 +1869,7 @@
           "id": "exhibition",
           "label": "전시",
           "original": "Exhibition Coverage",
-          "note": "인하우스 제작.",
+          "note": "",
           "items": [
             {
               "id": "s25-exhibition-31",
@@ -1895,7 +1895,7 @@
           "id": "trip",
           "label": "출장",
           "original": "Business Trip",
-          "note": "Shanghai. Shanghai Auto Show 2025.",
+          "note": "2025 상하이 모터쇼 현장 취재.",
           "items": [
             {
               "id": "s25-trip-06",
@@ -1934,18 +1934,40 @@
         "label": "제작한 콘텐츠"
       },
       {
-        "value": "5개 산업",
-        "label": "방송부터 전기차까지"
+        "value": "6년+",
+        "label": "팀장·실장 리더 경력"
       }
     ],
-    "featured": [
-      "yn3FxH51XjU",
-      "rmB8h8haJRk",
-      "bH9gXgYhGT8",
-      "Byv80OIv8bw",
-      "wZ1bxLxjbVI",
-      "GRLrigtabT0"
-    ],
+    "featured": {
+      "current": [
+        {
+          "id": "yn3FxH51XjU"
+        },
+        {
+          "id": "rmB8h8haJRk"
+        },
+        {
+          "id": "bH9gXgYhGT8"
+        }
+      ],
+      "past": [
+        {
+          "id": "kck7a-Ofw2s",
+          "kicker": "라인게임즈 · TVC",
+          "detail": "뉴욕 현지 제작팀 원격 연출 · 외주 총괄"
+        },
+        {
+          "id": "OP59RJWIoBA",
+          "kicker": "로커스 sellev. · 브랜디드",
+          "detail": "글로벌 브랜드 콘텐츠 메인 연출"
+        },
+        {
+          "id": "ugofDibMNJI",
+          "kicker": "MLB UCC 콘테스트 · 대상",
+          "detail": "기획·연출·촬영·편집"
+        }
+      ]
+    },
     "current": [
       "브라이트에너지파트너스의 전기차 사업부문",
       "워터(WATER) 마케팅팀 영상 콘텐츠 PD - 선임매니저"
@@ -1957,8 +1979,8 @@
     "career": [
       {
         "period": "2023.05 – 재직 중",
-        "company": "Brite Energy Partners · 전기차 충전사업부문 워터(WATER)",
-        "title": "마케팅팀 영상 선임매니저 · 메인 PD",
+        "company": "브라이트에너지파트너스 · 전기차 사업부문 워터(WATER)",
+        "title": "마케팅팀 영상 콘텐츠 PD · 선임매니저",
         "era": "s25",
         "points": [
           "실사용자 다큐멘터리 「WATER TRIBE」 시리즈 리드, Sound of Waves·I AM GROOT 등 브랜드 시리즈 기획·연출",

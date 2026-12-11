@@ -669,6 +669,13 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 .grid-home .card:first-child .card-body { padding: 18px 22px 22px; }
 .grid-home .card:first-child .card-title { font-size: clamp(20px, 2.2vw, 28px); }
 .grid-home .card-kicker { color: var(--accent); font-weight: 650; }
+.featured-label { font-size: 15px; color: var(--muted); font-weight: 600; letter-spacing: 0; margin: 8px 0 14px; }
+.grid-now + .featured-label { margin-top: 36px; }
+.grid.grid-now { grid-template-columns: 2fr 1fr; grid-template-rows: auto auto; gap: 20px; }
+.grid-now .card:first-child { grid-row: span 2; }
+.grid-now .card:first-child .card-title { font-size: clamp(20px, 2.2vw, 28px); }
+.grid-now .card-kicker, .grid-past .card-kicker { color: var(--accent); font-weight: 650; }
+.grid.grid-past { grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .featured-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 
 .career { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
@@ -701,6 +708,8 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 @media (max-width: 900px) {
   .home-hero { min-height: 0; }
   .grid.grid-home { grid-template-columns: 1fr 1fr; }
+  .grid.grid-now { grid-template-columns: 1fr 1fr; }
+  .grid-now .card:first-child { grid-column: 1 / -1; grid-row: auto; }
   .grid-home .card:first-child { grid-column: 1 / -1; grid-row: auto; }
   .career-row { grid-template-columns: 1fr; gap: 6px; }
   .facts { grid-template-columns: 1fr; }
@@ -712,7 +721,7 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
   .home-hero .eyebrow .dash { display: none; }
   .stats b { font-size: 22px; }
   .stats span { font-size: 12px; }
-  .grid.grid-home { grid-template-columns: 1fr; }
+  .grid.grid-home, .grid.grid-now, .grid.grid-past { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 900px) {

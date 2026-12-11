@@ -201,10 +201,12 @@ function indexPage() {
   const h = site.home;
   const description = `${h.role}. ${h.lede.join(" ")}`;
   const stats = h.stats.map((s) => `<li><b>${esc(s.value)}</b><span>${esc(s.label)}</span></li>`).join("");
-  const featured = h.featured.map((id) => {
-    const { era, group, item } = findItem(id);
-    return card(era, group, item);
-  }).join("");
+  const pick = (entry) => {
+    const { era, group, item } = findItem(entry.id);
+    return card(era, group, { ...item, series: entry.kicker || item.series, detail: entry.detail ?? item.detail, caption: entry.detail ? [] : item.caption });
+  };
+  const featuredNow = h.featured.current.map(pick).join("");
+  const featuredPast = h.featured.past.map(pick).join("");
   const s25 = site.eras.find((era) => era.channel);
   const r = site.resume;
   const career = r.career.map((c) => `<li class="career-row">
@@ -255,8 +257,11 @@ function indexPage() {
 
   <section class="section" id="featured">
     <div class="wrap">
-      ${sectionHead("Featured", "대표작", "워터(WATER) 유튜브 채널에서 기획부터 편집까지 직접 만든 영상입니다. 썸네일을 누르면 바로 재생됩니다.")}
-      <div class="grid grid-home">${featured}</div>
+      ${sectionHead("Featured", "대표작", "썸네일을 누르면 바로 재생됩니다.")}
+      <h3 class="featured-label">현재 · 워터(WATER)</h3>
+      <div class="grid grid-now">${featuredNow}</div>
+      <h3 class="featured-label">이전 대표작</h3>
+      <div class="grid grid-past">${featuredPast}</div>
       <div class="featured-actions">
         <a class="btn btn-primary" href="works.html">전체 작업 ${countItems()}개 보기 →</a>
         ${s25 ? `<a class="btn btn-ghost" href="${esc(s25.channel.url)}" target="_blank" rel="noopener">${esc(s25.channel.label)} ↗</a>` : ""}
@@ -280,7 +285,7 @@ function indexPage() {
   ${contactSection()}`;
 
   return page({
-    title: "김준서 KIM JUNSEO · 영상 포트폴리오",
+    title: "김준서 · 콘텐츠 제작 PD 포트폴리오",
     description,
     path: "/",
     current: "index.html",
@@ -338,8 +343,8 @@ function worksPage() {
   </section>`;
 
   return page({
-    title: "전체 작업 · 김준서 KIM JUNSEO",
-    description: "김준서의 영상 작업 전체. 워터(WATER) 채널, 게임, 뉴미디어, 뮤직비디오, 교육, 홍보 영상.",
+    title: "전체 작업 · 김준서 콘텐츠 제작 PD",
+    description: "김준서의 작업 전체. 워터(WATER) 채널, 게임, 브랜디드, 뉴미디어, 뮤직비디오, 교육, 홍보 영상.",
     path: "/works.html",
     current: "works.html",
     body,
@@ -433,7 +438,7 @@ function aboutPage() {
   </section>`;
 
   return page({
-    title: "소개 · 김준서 KIM JUNSEO",
+    title: "소개 · 김준서 콘텐츠 제작 PD",
     description: "김준서의 일하는 방식, 다루는 일, 연보.",
     path: "/about.html",
     current: "about.html",
@@ -444,7 +449,7 @@ function aboutPage() {
 function resumePage() {
   const r = site.resume;
   const description = `김준서 이력서. ${r.headline}. 콘텐츠 제작 경력 ${r.total}.`;
-  return `${head({ title: "김준서 이력서 · KIM JUNSEO", description, path: "/resume.html" })}
+  return `${head({ title: "이력서 · 김준서 콘텐츠 제작 PD", description, path: "/resume.html" })}
 <body class="resume">
 ${nav("resume.html")}
 <main class="resume-sheet" id="content">
