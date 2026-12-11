@@ -71,9 +71,10 @@ function nav(current) {
     <a class="brand" href="index.html">김준서<small>Kim Junseo</small></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-label="메뉴" data-nav-toggle><span></span></button>
     <nav class="nav-links" data-nav-links>
-      ${item("index.html#about", "소개")}
-      ${item("index.html#skills", "기술")}
-      ${item("index.html#work", "작업")}
+      ${item("index.html#featured", "대표작")}
+      ${item("index.html#career", "경력")}
+      ${item("works.html", "전체 작업")}
+      ${item("about.html", "소개")}
       ${item("index.html#contact", "연락")}
       ${item("resume.html", "이력서")}
     </nav>
@@ -114,9 +115,230 @@ function card(era, group, item) {
 </button>`;
 }
 
+const lightbox = `<dialog class="lightbox" id="lightbox" aria-label="영상">
+  <div class="lb">
+    <div class="lb-bar">
+      <div>
+        <button class="icon-btn" type="button" data-prev aria-label="이전 작업">←</button>
+        <button class="icon-btn" type="button" data-next aria-label="다음 작업">→</button>
+      </div>
+      <button class="icon-btn" type="button" data-close aria-label="닫기">×</button>
+    </div>
+    <div class="lb-stage" data-stage></div>
+    <div class="lb-copy" data-meta></div>
+  </div>
+</dialog>`;
+
+function page({ title, description, path, current, body, extra = "" }) {
+  return `${head({ title, description, path })}
+<body>
+${nav(current)}
+<main id="content">
+${body}
+</main>
+${footer()}
+${lightbox}
+${extra}
+<script src="assets/site.js"></script>
+</body>
+</html>
+`;
+}
+
+function sectionHead(kicker, title, text) {
+  return `<div class="section-head">
+        <div class="kicker">${esc(kicker)}</div>
+        <div>
+          <h2>${esc(title)}</h2>
+          ${text ? `<p>${esc(text)}</p>` : ""}
+        </div>
+      </div>`;
+}
+
+function findItem(youtube) {
+  for (const era of site.eras) {
+    for (const group of era.groups) {
+      const item = group.items.find((entry) => entry.youtube === youtube);
+      if (item) return { era, group, item };
+    }
+  }
+  throw new Error(`featured video not found: ${youtube}`);
+}
+
+function contactSection() {
+  return `<section class="section" id="contact">
+    <div class="wrap">
+      ${sectionHead("Contact", "연락", "")}
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span>E-MAIL</span>
+          <strong><a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a></strong>
+          <button class="btn btn-ghost" type="button" data-copy="${esc(site.profile.email)}">메일 주소 복사</button>
+        </div>
+        <div class="contact-card">
+          <span>MOBILE</span>
+          <strong><a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a></strong>
+          <button class="btn btn-ghost" type="button" data-copy="${esc(site.profile.phone)}">번호 복사</button>
+        </div>
+        <div class="contact-card">
+          <span>RESUME</span>
+          <strong>한 장 이력서</strong>
+          <a class="btn btn-primary" href="resume.html">이력서 열기</a>
+        </div>
+      </div>
+    </div>
+  </section>`;
+}
+
+function countVideos() {
+  return site.eras.reduce((sum, era) => sum + era.groups.reduce((inner, group) => inner + group.items.filter((item) => item.type === "youtube").length, 0), 0);
+}
+function countItems() {
+  return site.eras.reduce((sum, era) => sum + era.groups.reduce((inner, group) => inner + group.items.length, 0), 0);
+}
+
 function indexPage() {
-  const description = "14년간 동적인 것을 제작해 온 김준서. 뉴미디어, 뮤직비디오, 교육, 강연, 홍보, 게임, 라이브, 전기차 브랜드 영상을 만듭니다.";
-  const videoCount = site.eras.reduce((sum, era) => sum + era.groups.reduce((inner, group) => inner + group.items.filter((item) => item.type === "youtube").length, 0), 0);
+  const h = site.home;
+  const description = `${h.role}. ${h.lede}`;
+  const stats = h.stats.map((s) => `<li><b>${esc(s.value)}</b><span>${esc(s.label)}</span></li>`).join("");
+  const featured = h.featured.map((id) => {
+    const { era, group, item } = findItem(id);
+    return card(era, group, item);
+  }).join("");
+  const s25 = site.eras.find((era) => era.channel);
+  const career = h.career.map((c) => `<li class="career-row">
+      <div class="career-period">${esc(c.period)}</div>
+      <div>
+        <h3>${esc(c.title)}</h3>
+        <ul>${c.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+        <a class="more" href="works.html#era-${esc(c.era)}">이 시기 작업 보기 →</a>
+      </div>
+    </li>`).join("");
+  const skills = site.skills.map((s) => `<a class="skill-chip" href="about.html#skill-${esc(s.id)}">${esc(s.title)}</a>`).join("");
+
+  const person = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: site.profile.nameKo,
+    alternateName: site.profile.nameEn,
+    jobTitle: h.role,
+    email: site.profile.email,
+    telephone: site.profile.phoneTel,
+    url: site.siteUrl,
+  };
+
+  const body = `  <section class="wrap hero home-hero" id="top">
+    <div>
+      <div class="eyebrow">${esc(h.eyebrow)}</div>
+      <h1>${esc(site.profile.nameKo)}</h1>
+      <p class="name-en">${esc(site.profile.nameEn)}</p>
+      <p class="role">${esc(h.role)}</p>
+      <p class="lede">${esc(h.lede)}</p>
+      <ul class="stats">${stats}</ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#featured">대표작 보기</a>
+        <a class="btn btn-ghost" href="resume.html">한 장 이력서</a>
+        <a class="btn btn-ghost" href="#contact">연락하기</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      ${picture(site.profile.portrait, "카메라를 들고 서 있는 김준서", `fetchpriority="high"`)}
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="wrap">
+      ${sectionHead("Featured", "대표작", "워터(WATER) 유튜브 채널에서 기획부터 편집까지 직접 만든 영상입니다. 썸네일을 누르면 바로 재생됩니다.")}
+      <div class="grid grid-home">${featured}</div>
+      <div class="featured-actions">
+        <a class="btn btn-primary" href="works.html">전체 작업 ${countItems()}개 보기 →</a>
+        ${s25 ? `<a class="btn btn-ghost" href="${esc(s25.channel.url)}" target="_blank" rel="noopener">${esc(s25.channel.label)} ↗</a>` : ""}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="career">
+    <div class="wrap">
+      ${sectionHead("Career", "경력", "")}
+      <ol class="career">${career}</ol>
+      <div class="skill-strip">
+        <span>다루는 일</span>
+        ${skills}
+      </div>
+      <p class="about-link"><a href="about.html">자기소개, 연보 전체, 일하는 방식 보기 →</a></p>
+    </div>
+  </section>
+
+  ${contactSection()}`;
+
+  return page({
+    title: "김준서 KIM JUNSEO · 영상 포트폴리오",
+    description,
+    path: "/",
+    current: "index.html",
+    body,
+    extra: `<script type="application/ld+json">${JSON.stringify(person)}</script>`,
+  });
+}
+
+function worksPage() {
+  const eraButtons = [`<button class="chip" type="button" data-era-filter="all" aria-pressed="true">전체 시기</button>`]
+    .concat(site.eras.map((era) => `<button class="chip" type="button" data-era-filter="${esc(era.id)}" aria-pressed="false">${esc(era.label)}</button>`))
+    .join("");
+  const groupRows = site.eras.map((era) => {
+    const chips = [`<button class="chip" type="button" data-group-filter="all" aria-pressed="true">전체</button>`]
+      .concat(era.groups.map((group) => `<button class="chip" type="button" data-group-filter="${esc(group.id)}" aria-pressed="false">${esc(group.label)}</button>`))
+      .join("");
+    return `<div class="chips group-row" data-group-row="${esc(era.id)}" hidden>${chips}</div>`;
+  }).join("");
+  const eraBlocks = site.eras.slice().reverse().map((era) => {
+    const groups = era.groups.map((group) => `<div class="group" data-group-block="${esc(group.id)}"${group.id === "stills" ? ` id="presence"` : ""}>
+      <h3>${esc(group.label)}</h3>
+      ${group.note ? `<p class="group-note">${esc(group.note)}</p>` : ""}
+      <div class="grid${group.layout === "feature" ? " grid-feature" : ""}">${group.items.map((item) => card(era, group, item)).join("")}</div>
+    </div>`).join("");
+    return `<section class="era" data-era-block="${esc(era.id)}" id="era-${esc(era.id)}">
+      <div class="era-head">
+        <div class="kicker">${esc(era.kicker)} · ${esc(era.label)}</div>
+        <h2>${esc(era.title)}</h2>
+        <p class="sub">${esc(era.summary)}</p>
+        ${era.channel ? `<a class="btn btn-primary era-channel" href="${esc(era.channel.url)}" target="_blank" rel="noopener">${esc(era.channel.label)} <span aria-hidden="true">→</span></a>` : ""}
+      </div>
+      ${groups}
+    </section>`;
+  }).join("");
+
+  const body = `  <section class="section page-top" id="work">
+    <div class="wrap">
+      ${sectionHead("Works", "전체 작업", `영상 ${countVideos()}편을 포함한 ${countItems()}개 작업입니다. 최근 작업부터 보이고, 시기와 갈래로 좁힐 수 있습니다.`)}
+      <noscript><p>영상을 재생하려면 자바스크립트가 필요합니다. 제목과 설명은 이 목록에 있습니다.</p></noscript>
+    </div>
+    <div class="work-bar">
+      <div class="wrap">
+        <div class="chips" role="toolbar" aria-label="시기">${eraButtons}</div>
+        ${groupRows}
+        <div class="work-meta">
+          <label>검색 <input class="search" type="search" data-search placeholder="제목, 역할, 프로젝트" aria-label="작업 검색"></label>
+          <span data-count></span>
+        </div>
+        <p data-empty hidden>해당하는 작업이 없습니다. 다른 단어로 찾아 보세요.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      ${eraBlocks}
+    </div>
+  </section>`;
+
+  return page({
+    title: "전체 작업 · 김준서 KIM JUNSEO",
+    description: "김준서의 영상 작업 전체. 워터(WATER) 채널, 게임, 뉴미디어, 뮤직비디오, 교육, 홍보 영상.",
+    path: "/works.html",
+    current: "works.html",
+    body,
+  });
+}
+
+function aboutPage() {
   const traits = site.traits.map((line) => `<li>${esc(line)}</li>`).join("");
   const essays = site.essays.map((essay) => `<article class="essay" id="${esc(essay.id)}">
     ${essay.kicker ? `<div class="mini">${esc(essay.kicker)}</div>` : ""}
@@ -148,82 +370,13 @@ function indexPage() {
     </article>`;
   }).join("");
 
-  const eraButtons = [`<button class="chip" type="button" data-era-filter="all" aria-pressed="true">전체 시기</button>`]
-    .concat(site.eras.map((era) => `<button class="chip" type="button" data-era-filter="${esc(era.id)}" aria-pressed="false">${esc(era.label)}</button>`))
-    .join("");
-  const groupRows = site.eras.map((era) => {
-    const chips = [`<button class="chip" type="button" data-group-filter="all" aria-pressed="true">전체</button>`]
-      .concat(era.groups.map((group) => `<button class="chip" type="button" data-group-filter="${esc(group.id)}" aria-pressed="false">${esc(group.label)}</button>`))
-      .join("");
-    return `<div class="chips group-row" data-group-row="${esc(era.id)}" hidden>${chips}</div>`;
-  }).join("");
-
-  const eraBlocks = site.eras.map((era) => {
-    const groups = era.groups.map((group) => `<div class="group" data-group-block="${esc(group.id)}"${group.id === "stills" ? ` id="presence"` : ""}>
-      <h3>${esc(group.label)}</h3>
-      ${group.note ? `<p class="group-note">${esc(group.note)}</p>` : ""}
-      <div class="grid${group.layout === "feature" ? " grid-feature" : ""}">${group.items.map((item) => card(era, group, item)).join("")}</div>
-    </div>`).join("");
-    return `<section class="era" data-era-block="${esc(era.id)}" id="era-${esc(era.id)}">
-      <div class="era-head">
-        <div class="kicker">${esc(era.kicker)} · ${esc(era.label)}</div>
-        <h2>${esc(era.title)}</h2>
-        <p class="sub">${esc(era.summary)}</p>
-        ${era.channel ? `<a class="btn btn-primary era-channel" href="${esc(era.channel.url)}" target="_blank" rel="noopener">${esc(era.channel.label)} <span aria-hidden="true">→</span></a>` : ""}
-      </div>
-      ${groups}
-    </section>`;
-  }).join("");
-
-  const person = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: site.profile.nameKo,
-    alternateName: site.profile.nameEn,
-    email: site.profile.email,
-    telephone: site.profile.phoneTel,
-    url: site.siteUrl,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "55, Yangcheon-ro 55-gil",
-      addressLocality: "Gangseo-gu",
-      addressRegion: "Seoul",
-      addressCountry: "KR",
-    },
-  };
-
-  return `${head({ title: "김준서 KIM JUNSEO · 영상 포트폴리오", description, path: "/" })}
-<body>
-${nav("")}
-<main id="content">
-  <section class="wrap hero" id="top">
-    <div>
-      <div class="eyebrow">${esc(site.hero.eyebrow)}</div>
-      <p class="name-en">${esc(site.profile.nameEn)}</p>
-      <h1>${site.hero.lines.map((line) => emph(line, site.hero.emphasis)).join("<br>")}</h1>
-      <p class="quote">“${esc(site.hero.quote).replace(esc("존재"), `<a href="#presence">존재</a>`)}”</p>
+  const body = `  <section class="section page-top" id="about">
+    <div class="wrap">
+      ${sectionHead("About", "소개", "")}
+      <p class="quote">“${esc(site.hero.quote).replace(esc("존재"), `<a href="works.html#presence">존재</a>`)}”</p>
       <p class="lede">${esc(site.hero.quoteNote)}</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#work">작업 보기</a>
-        <button class="btn btn-ghost" type="button" data-type="youtube" data-youtube="${esc(site.profile.introVideo.youtube)}" data-availability="${esc(site.profile.introVideo.availability)}" data-heading="${esc(site.profile.introVideo.heading)}" data-detail="" data-caption="첫 화면 배경으로 걸려 있던 인트로 영상입니다.">Branding Intro</button>
-        <a class="btn btn-ghost" href="resume.html">한 장 이력서</a>
-      </div>
-      <p class="lede">수록 영상 ${videoCount}편. 썸네일을 누르면 그 영상만 재생됩니다.</p>
-      <ul class="domains">${site.hero.domains.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
-    </div>
-    <div class="hero-visual">
-      ${picture(site.profile.portrait, "카메라를 들고 서 있는 김준서", `fetchpriority="high"`)}
-    </div>
-  </section>
-
-  <section class="section" id="about">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">01 · About</div>
-        <div>
-          <h2>소개</h2>
-          <p>자기소개를 읽기 쉽게 문단으로 나눴습니다.</p>
-        </div>
+        <button class="btn btn-ghost" type="button" data-type="youtube" data-youtube="${esc(site.profile.introVideo.youtube)}" data-availability="${esc(site.profile.introVideo.availability)}" data-heading="${esc(site.profile.introVideo.heading)}" data-detail="" data-caption="브랜딩 인트로 영상입니다.">Branding Intro 보기</button>
       </div>
       <p>${esc(site.traitsLead)}</p>
       <ul class="traits">${traits}</ul>
@@ -232,109 +385,27 @@ ${nav("")}
     </div>
   </section>
 
-  <section class="section" id="path">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">02 · Path</div>
-        <div>
-          <h2>쉬지 않고 달려온 길</h2>
-          <p>연도는 원래 연보에서 같은 줄에 있던 글을 기준으로 맞췄습니다. 연도가 비어 있던 줄은 바로 위 해에 붙였습니다.</p>
-        </div>
-      </div>
-      <ol class="timeline">${timeline}</ol>
-    </div>
-  </section>
-
   <section class="section" id="skills">
     <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">03 · Jobskill</div>
-        <div>
-          <h2>다루는 일</h2>
-          <p>촬영, 편집, 연출, 템플릿, 라이브. 수준 표기는 본인이 적어 둔 그대로입니다.</p>
-        </div>
-      </div>
+      ${sectionHead("Jobskill", "다루는 일", "촬영, 편집, 연출, 템플릿, 라이브.")}
       ${skills}
     </div>
   </section>
 
-  <section class="section" id="work">
-    <div class="work-bar">
-      <div class="wrap">
-        <div class="chips" role="toolbar" aria-label="시기">${eraButtons}</div>
-        ${groupRows}
-        <div class="work-meta">
-          <label>검색 <input class="search" type="search" data-search placeholder="제목, 역할, 프로젝트" aria-label="작업 검색"></label>
-          <span data-count></span>
-        </div>
-        <p data-empty hidden>해당하는 작업이 없습니다. 다른 단어로 찾아 보세요.</p>
-      </div>
-    </div>
+  <section class="section" id="path">
     <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">04 · Work</div>
-        <div>
-          <h2>작업</h2>
-          <p>시기와 갈래로 좁힐 수 있습니다. 제목은 원래 캡션이고, 캡션이 없으면 유튜브에 올라온 제목입니다.</p>
-          <noscript><p>영상을 재생하려면 자바스크립트가 필요합니다. 제목과 설명은 이 목록에 있습니다.</p></noscript>
-        </div>
-      </div>
-      ${eraBlocks}
+      ${sectionHead("Path", "쉬지 않고 달려온 길", "")}
+      <ol class="timeline">${timeline}</ol>
     </div>
-  </section>
+  </section>`;
 
-  <section class="section" id="contact">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">05 · Contact</div>
-        <div>
-          <h2>연락</h2>
-          <p>원래 사이트 하단에 있던 연락처입니다.</p>
-        </div>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <span>E-MAIL</span>
-          <strong><a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a></strong>
-          <button class="btn btn-ghost" type="button" data-copy="${esc(site.profile.email)}">메일 주소 복사</button>
-        </div>
-        <div class="contact-card">
-          <span>MOBILE</span>
-          <strong><a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a></strong>
-          <button class="btn btn-ghost" type="button" data-copy="${esc(site.profile.phone)}">번호 복사</button>
-        </div>
-        <div class="contact-card">
-          <span>ADDRESS</span>
-          <strong>${esc(site.profile.address)}</strong>
-        </div>
-        <div class="contact-card">
-          <span>RESUME</span>
-          <strong>한 장으로 인쇄</strong>
-          <a class="btn btn-primary" href="resume.html">이력서 열기</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-${footer()}
-<dialog class="lightbox" id="lightbox" aria-label="영상">
-  <div class="lb">
-    <div class="lb-bar">
-      <div>
-        <button class="icon-btn" type="button" data-prev aria-label="이전 작업">←</button>
-        <button class="icon-btn" type="button" data-next aria-label="다음 작업">→</button>
-      </div>
-      <button class="icon-btn" type="button" data-close aria-label="닫기">×</button>
-    </div>
-    <div class="lb-stage" data-stage></div>
-    <div class="lb-copy" data-meta></div>
-  </div>
-</dialog>
-<script type="application/ld+json">${JSON.stringify(person)}</script>
-<script src="assets/site.js"></script>
-</body>
-</html>
-`;
+  return page({
+    title: "소개 · 김준서 KIM JUNSEO",
+    description: "김준서의 자기소개, 일하는 방식, 다루는 일, 연보.",
+    path: "/about.html",
+    current: "about.html",
+    body,
+  });
 }
 
 function resumePage() {
@@ -401,17 +472,21 @@ await cp(join(root, "src", "site.css"), join(dist, "assets", "site.css"));
 await cp(join(root, "src", "site.js"), join(dist, "assets", "site.js"));
 await writeFile(join(dist, "index.html"), indexPage());
 await writeFile(join(dist, "resume.html"), resumePage());
+await writeFile(join(dist, "works.html"), worksPage());
+await writeFile(join(dist, "about.html"), aboutPage());
 await writeFile(join(dist, "404.html"), missingPage());
 await writeFile(join(dist, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${site.siteUrl.replace(/\/$/, "")}/sitemap.xml\n`);
 await writeFile(join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${site.siteUrl.replace(/\/$/, "")}/</loc></url>
+  <url><loc>${site.siteUrl.replace(/\/$/, "")}/works.html</loc></url>
+  <url><loc>${site.siteUrl.replace(/\/$/, "")}/about.html</loc></url>
   <url><loc>${site.siteUrl.replace(/\/$/, "")}/resume.html</loc></url>
 </urlset>
 `);
 await writeFile(join(dist, ".nojekyll"), "");
 
-const html = await readFile(join(dist, "index.html"), "utf8");
+const html = await readFile(join(dist, "works.html"), "utf8");
 const videos = (html.match(/data-type="youtube"/g) || []).length;
 if (!html.includes("김준서") || videos < 100) {
   throw new Error("build output looks incomplete");

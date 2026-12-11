@@ -36,6 +36,8 @@ npm run build
 
 이미지나 외부 링크 카드는 `type`을 `"image"` 또는 `"link"`로 하고, `image`에 `webp`와 `fallback` 경로를 적습니다. 새 이미지는 `assets/images/`에 WebP와 JPEG(또는 PNG)를 함께 넣습니다.
 
+홈 첫 화면의 직함·소개·핵심 숫자·대표작·경력 요약은 `home`에 있습니다. 대표작은 `home.featured`에 유튜브 ID를 순서대로 적으면 됩니다.
+
 소개 문장, 연보, 기술, 연락처도 같은 파일의 `hero`, `essays`, `timeline`, `skills`, `profile`에 있습니다.
 
 사이트를 다른 주소에 연결하면 `siteUrl`을 그 주소로 바꿉니다. 공유 미리보기(OG)와 사이트맵이 이 값을 씁니다. 끝에 슬래시는 붙이지 않습니다.
@@ -92,7 +94,9 @@ python3 -m http.server 4173 --directory dist
 - `src/site.css`, `src/site.js` — 화면과 라이트박스, 필터, 복사 버튼
 - `scripts/build.mjs` — `dist` 생성. 별도 패키지 설치는 필요 없습니다.
 - `assets/images/` — 초상과 스틸. WebP와 JPEG 폴백
-- `index.html` — 소개, 연보, 기술, 작업, 연락
+- `index.html` — 홈. 첫 화면(직함·핵심 숫자), 대표작 6편, 경력 요약, 연락
+- `works.html` — 전체 작업. 시기·갈래 필터와 검색
+- `about.html` — 자기소개, 에세이, 다루는 일, 연보
 - `resume.html` — 인쇄용 한 장 이력서
 - `404.html` — 없는 주소
 
