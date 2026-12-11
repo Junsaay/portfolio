@@ -409,7 +409,7 @@ function aboutPage() {
 }
 
 function resumePage() {
-  const description = "김준서 한 장 이력서. 14년간 영상과 모션 콘텐츠를 제작해 온 기록.";
+  const description = "김준서 한 장 이력서. 15년간 영상과 모션 콘텐츠를 제작해 온 기록.";
   const career = site.timeline.filter((entry) => Number(entry.year) >= 2008);
   return `${head({ title: "김준서 이력서 · KIM JUNSEO", description, path: "/resume.html" })}
 <body class="resume">
@@ -418,7 +418,7 @@ ${nav("resume.html")}
   <div class="kicker">Resume</div>
   <h1>${esc(site.profile.nameKo)}</h1>
   <p class="name-en">${esc(site.profile.nameEn)}</p>
-  <p>14년간 동적인 것을 제작해 왔습니다. 당장 필요한 때에, 꼭 필요한 곳에, 필요한 존재로 쓰이고 싶습니다.</p>
+  <p>15년간 동적인 것을 제작해 왔습니다. 당장 필요한 때에, 꼭 필요한 곳에, 필요한 존재로 쓰이고 싶습니다.</p>
   <div class="row-contact">
     <a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a>
     <a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a>

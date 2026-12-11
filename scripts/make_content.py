@@ -292,8 +292,8 @@ site = {
         },
     },
     "hero": {
-        "eyebrow": "Motion · Video · 14 years",
-        "lines": ["안녕하세요.", "14년간 동적인 것을 제작해 온", "김준서입니다."],
+        "eyebrow": "Motion · Video · 15 years",
+        "lines": ["안녕하세요.", "15년간 동적인 것을 제작해 온", "김준서입니다."],
         "emphasis": "동적인 것",
         "quote": "당장 필요한 때에, 꼭 필요한 곳에, 필요한 존재",
         "quoteNote": "제 가치가 더해지면 더 빛날 수 있는 곳에 사용되었으면 합니다.",
