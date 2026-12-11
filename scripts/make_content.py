@@ -220,8 +220,8 @@ def finalize_group(era, group, raw_items):
 eras = []
 era_meta = [
     ("s1", "~2016", "SEASON 1", "기본기와 경험 쌓기", "2016년 이전. 촬영, 연출, 편집의 기본기를 쌓던 시기입니다."),
-    ("s2", "2016–2024", "SEASON 2", "기본기와 경험을 능력으로 발휘", "2016년부터 2024년. 뉴미디어, 게임, 라이브로 역할을 넓힌 시기입니다."),
-    ("s25", "2024–", "SEASON 2.5", "미래산업에 대비하기, AI", "BRITE ENERGY PARTNERS 전기차 충전 사업 부문. 인하우스에서 브랜드 영상을 만듭니다."),
+    ("s2", "2016–2023", "SEASON 2", "기본기와 경험을 능력으로 발휘", "2016년부터 2023년. 뉴미디어, 게임, 라이브로 역할을 넓힌 시기입니다."),
+    ("s25", "2023–", "SEASON 2.5", "미래산업에 대비하기, AI", "BRITE ENERGY PARTNERS 전기차 충전 사업 부문. 인하우스에서 브랜드 영상을 만듭니다."),
 ]
 for eid, label, kicker, title, summary in era_meta:
     eras.append({
