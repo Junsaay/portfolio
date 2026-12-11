@@ -266,7 +266,7 @@ function indexPage() {
 
   <section class="section" id="career">
     <div class="wrap">
-      ${sectionHead("Career", "경력", `총 ${r.total}. 최근 순입니다.`)}
+      ${sectionHead("Career", "경력", `${r.total}. 최근 순입니다.`)}
       <ol class="career">${career}</ol>
       ${facts}
       <div class="skill-strip">
@@ -432,7 +432,7 @@ ${nav("resume.html")}
     <a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a>
   </div>
   <p class="no-print"><button class="btn btn-primary" type="button" onclick="window.print()">인쇄</button> <a class="btn btn-ghost" href="index.html">포트폴리오</a></p>
-  <h2>경력 · 총 ${esc(r.total)}</h2>
+  <h2>경력 · ${esc(r.total)}</h2>
   <ul>
     ${r.career.map((c) => `<li><strong>${esc(c.period)} · ${esc(c.company)}</strong><br>${esc(c.title)}. ${c.points.map(esc).join(" / ")}</li>`).join("")}
   </ul>
