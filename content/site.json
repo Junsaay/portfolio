@@ -1954,17 +1954,56 @@
         {
           "id": "kck7a-Ofw2s",
           "kicker": "라인게임즈 · TVC",
-          "detail": "뉴욕 현지 제작팀 원격 연출 · 외주 총괄"
+          "detail": "뉴욕 현지 제작팀 원격 연출 · 외주 총괄",
+          "title": "언디셈버 해외 로케 TVC · 뉴욕편"
+        },
+        {
+          "id": "iTG1XZF0eCw",
+          "kicker": "로커스 sellev. · 사회공헌",
+          "detail": "사회공헌 브랜디드 캠페인 메인 연출",
+          "title": "Samsung #DoWhatYouCant"
         },
         {
           "id": "OP59RJWIoBA",
           "kicker": "로커스 sellev. · 브랜디드",
-          "detail": "글로벌 브랜드 콘텐츠 메인 연출"
+          "detail": "글로벌 브랜드 캠페인 메인 연출",
+          "title": "SK-II #INEVEREXPIRE · 이시영 편"
+        },
+        {
+          "id": "S6-brwlmwq4",
+          "kicker": "로커스 sellev. · 나이키",
+          "detail": "브랜디드 시리즈 연출",
+          "title": "나이키 스니커즈 토크 · 삭다트 편"
+        },
+        {
+          "id": "Qj7HScn5Qgw",
+          "kicker": "이투스교육 · PR",
+          "detail": "1타 강사 메인 PR 영상 연출·촬영·편집",
+          "title": "이투스교육 브랜드 PR"
+        },
+        {
+          "id": "KSQub_PkpCM",
+          "kicker": "멜론TV · ASK in a box",
+          "detail": "웹 예능 라이브 현장 연출",
+          "title": "블락비 「닐리리 맘보」"
+        },
+        {
+          "id": "KMR525DgQC8",
+          "kicker": "뮤직비디오",
+          "detail": "뮤직비디오 연출",
+          "title": "빅스몰 「식어버린커피」 MV"
+        },
+        {
+          "id": "1Ieyd7jPjWA",
+          "kicker": "프리스타일타운 · AMPER",
+          "detail": "힙합 콘텐츠 비주얼 아트 디렉팅",
+          "title": "AMPER · 산이 편"
         },
         {
           "id": "ugofDibMNJI",
           "kicker": "MLB UCC 콘테스트 · 대상",
-          "detail": "기획·연출·촬영·편집"
+          "detail": "기획·연출·촬영·편집",
+          "title": "Make Your Present Story"
         }
       ]
     },

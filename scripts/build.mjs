@@ -209,7 +209,7 @@ function indexPage() {
   const stats = h.stats.map((s) => `<li><b>${esc(s.value)}</b><span>${esc(s.label)}</span></li>`).join("");
   const pick = (entry) => {
     const { era, group, item } = findItem(entry.id);
-    return card(era, group, { ...item, series: entry.kicker || item.series, detail: entry.detail ?? item.detail, caption: entry.detail ? [] : item.caption });
+    return card(era, group, { ...item, heading: entry.title || item.heading, series: entry.kicker || item.series, detail: entry.detail ?? item.detail, caption: entry.detail ? [] : item.caption });
   };
   const featuredNow = h.featured.current.map(pick).join("");
   const featuredPast = h.featured.past.map(pick).join("");
@@ -266,7 +266,7 @@ function indexPage() {
       ${sectionHead("Now · WATER", "현재 대표작", "워터(WATER) 마케팅팀에서 기획·연출한 콘텐츠입니다. 썸네일을 누르면 바로 재생됩니다.")}
       <div class="grid grid-now">${featuredNow}</div>
       <div class="featured-past">
-        ${sectionHead("Before", "이전 대표작", "라인게임즈, 로커스(sellev.), HanaProduction 시절 작업입니다.")}
+        ${sectionHead("Before", "이전 대표작", "라인게임즈, 로커스(sellev.), 이투스교육, HanaProduction 시절 작업입니다.")}
         <div class="grid grid-past">${featuredPast}</div>
       </div>
       <div class="featured-actions">
