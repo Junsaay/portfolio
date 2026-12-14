@@ -459,6 +459,23 @@ function aboutPage() {
   });
 }
 
+function span(period) {
+  const [rawFrom, rawTo] = period.split("–").map((part) => part.trim());
+  const now = new Date();
+  const parse = (text, end) => {
+    const [y, m] = text.split(".").map(Number);
+    return { y, m: m || (end ? 12 : 1) };
+  };
+  const current = /재직|현재/.test(rawTo);
+  const a = parse(rawFrom, false);
+  const b = current ? { y: now.getFullYear(), m: now.getMonth() + 1 } : parse(rawTo, true);
+  const months = (b.y - a.y) * 12 + (b.m - a.m) + 1;
+  const years = Math.floor(months / 12);
+  const rest = months % 12;
+  const length = [years ? `${years}년` : "", rest ? `${rest}개월` : ""].filter(Boolean).join(" ");
+  return { from: rawFrom, to: current ? "현재" : rawTo, length };
+}
+
 function resumePage() {
   const r = site.resume;
   const description = `김준서 이력서. ${r.headline}. 콘텐츠 제작 경력 ${r.total}.`;
@@ -469,27 +486,44 @@ ${nav("resume.html")}
   <div class="kicker">Resume</div>
   <h1>${esc(site.profile.nameKo)}</h1>
   <p class="name-en">${esc(site.profile.nameEn)}</p>
-  <p><strong>${esc(r.headline)}</strong><br>${site.home.current.map(esc).join(" ")}</p>
-  <div class="row-contact">
-    <a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a>
-    <a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a>
-  </div>
+  <p><strong>${esc(r.headline)}</strong><br>${site.home.current.map(esc).join("<br>")}</p>
+  <dl class="rs-contact">
+    <div><dt>E-mail</dt><dd><a href="mailto:${esc(site.profile.email)}">${esc(site.profile.email)}</a></dd></div>
+    <div><dt>Mobile</dt><dd><a href="tel:${esc(site.profile.phoneTel)}">${esc(site.profile.phone)}</a></dd></div>
+  </dl>
   <p class="no-print"><button class="btn btn-primary" type="button" onclick="window.print()">인쇄</button> <a class="btn btn-ghost" href="index.html">포트폴리오</a></p>
-  <h2>경력 · ${esc(r.total)}</h2>
-  <ul>
-    ${r.career.map((c) => `<li><strong>${esc(c.period)} · ${esc(c.company)}</strong><br>${esc(c.title)}. ${c.points.map(esc).join(" / ")}</li>`).join("")}
-  </ul>
+  <ul class="rs-stats">${site.home.stats.map((s) => `<li><b>${esc(s.value)}</b><span>${esc(s.label)}</span></li>`).join("")}</ul>
+
+  <h2>경력 <small>${esc(r.total)}</small></h2>
+  <ol class="rs-list">
+    ${r.career.map((c) => {
+      const { from, to, length } = span(c.period);
+      return `<li class="rs-row${to === "현재" ? " is-now" : ""}">
+      <div class="rs-when"><b>${esc(from)} – ${esc(to)}</b><span>${esc(length)}</span></div>
+      <div class="rs-what">
+        <h3>${esc(c.company)}</h3>
+        <p class="rs-role">${esc(c.title)}</p>
+        <ul>${c.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+      </div>
+    </li>`;
+    }).join("")}
+  </ol>
+
   <h2>학력</h2>
-  <ul>
-    ${r.education.map((e) => `<li><strong>${esc(e.period)}</strong> ${esc(e.school)} ${esc(e.major)}</li>`).join("")}
-  </ul>
-  <h2>수상 · 자격</h2>
-  <ul>
-    ${r.awards.map((a) => `<li><strong>${esc(a.year)}</strong> ${esc(a.name)}</li>`).join("")}
-    <li>${r.certs.map(esc).join(" · ")}</li>
-  </ul>
-  <h2>다루는 도구</h2>
-  <p>${r.tools.map(esc).join(" · ")}</p>
+  <ol class="rs-list">
+    ${r.education.map((e) => `<li class="rs-row"><div class="rs-when"><b>${esc(e.period.replace(" – ", " – "))}</b></div><div class="rs-what"><h3>${esc(e.school)}</h3><p class="rs-role">${esc(e.major)}</p></div></li>`).join("")}
+  </ol>
+
+  <h2>수상</h2>
+  <ol class="rs-list">
+    ${r.awards.map((a) => `<li class="rs-row"><div class="rs-when"><b>${esc(a.year)}</b></div><div class="rs-what"><h3>${esc(a.name)}</h3></div></li>`).join("")}
+  </ol>
+
+  <h2>자격 · 도구</h2>
+  <div class="rs-tags">
+    ${r.certs.map((c) => `<span class="tool is-cert">${esc(c)}</span>`).join("")}
+    ${r.tools.map((t) => `<span class="tool">${esc(t)}</span>`).join("")}
+  </div>
 </main>
 ${footer()}
 <script src="assets/site.js?v=${version}"></script>
