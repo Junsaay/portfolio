@@ -854,3 +854,26 @@ details p { color: var(--muted); font-size: 15px; margin: 10px 0 0; }
 @media (max-width: 640px) {
   .principles { grid-template-columns: 1fr; }
 }
+
+/* Mobile hero: portrait sits behind the text */
+@media (max-width: 640px) {
+  .home-hero { position: relative; overflow: hidden; }
+  .home-hero > div:first-child { position: relative; z-index: 1; }
+  .home-hero .hero-visual {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    right: -22%;
+    top: 24px;
+    width: 80%;
+    margin: 0;
+    opacity: 0.3;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 45%), linear-gradient(to bottom, #000 62%, transparent 92%);
+    -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(to right, transparent 0%, #000 45%), linear-gradient(to bottom, #000 62%, transparent 92%);
+            mask-composite: intersect;
+  }
+  .home-hero .hero-visual::before { display: none; }
+  .home-hero .hero-visual img { max-height: none; }
+  .home-hero .stats li { background: rgba(11, 12, 15, 0.72); }
+}
