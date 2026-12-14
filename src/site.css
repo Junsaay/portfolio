@@ -849,7 +849,7 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
   letter-spacing: -0.04em;
   margin: 14px 0 16px;
 }
-.principles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .principle {
   background: var(--bg-2);
   border: 1px solid var(--line);
