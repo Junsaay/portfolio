@@ -399,7 +399,7 @@ function aboutPage() {
       ${entry.items.map((item) => `<p>${esc(item)}</p>`).join("")}
     </div>
   </li>`;
-  const early = site.timeline.filter((entry) => Number(entry.year) < 2008).map(row).join("");
+  const early = site.timeline.filter((entry) => Number(entry.year) < 2008).slice().reverse().map(row).join("");
   const career = site.timeline.filter((entry) => Number(entry.year) >= 2008).slice().reverse().map(row).join("");
 
   const body = `  <section class="wrap about-hero page-top" id="about">
@@ -435,12 +435,18 @@ function aboutPage() {
 
   <section class="section" id="path">
     <div class="wrap">
-      ${sectionHead("Path", "쉬지 않고 달려온 길", "최근 순입니다.")}
-      <ol class="timeline">${career}</ol>
-      <details class="early">
-        <summary>그 전, 방송 현장 옆에서 자란 시절 (1993–2007)</summary>
-        <ol class="timeline">${early}</ol>
-      </details>
+      ${sectionHead("Path", "쉬지 않고 달려온 길", "")}
+      <div class="chips path-sort" role="group" aria-label="정렬">
+        <button class="chip" type="button" data-path-sort="new" aria-pressed="true">최신순</button>
+        <button class="chip" type="button" data-path-sort="old" aria-pressed="false">과거순</button>
+      </div>
+      <div data-path-list>
+        <ol class="timeline" data-path-main>${career}</ol>
+        <details class="early" data-path-early>
+          <summary>그 전, 방송 현장 옆에서 자란 시절 (1993–2007)</summary>
+          <ol class="timeline">${early}</ol>
+        </details>
+      </div>
     </div>
   </section>`;
 

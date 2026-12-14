@@ -225,3 +225,26 @@
 
   applyFilters();
 })();
+
+(() => {
+  const list = document.querySelector("[data-path-list]");
+  if (!list) return;
+  const main = list.querySelector("[data-path-main]");
+  const early = list.querySelector("[data-path-early]");
+  const earlyList = early.querySelector("ol");
+  const buttons = document.querySelectorAll("[data-path-sort]");
+  let order = "new";
+  const flip = (ol) => Array.from(ol.children).reverse().forEach((li) => ol.appendChild(li));
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const next = button.dataset.pathSort;
+      if (next === order) return;
+      order = next;
+      flip(main);
+      flip(earlyList);
+      if (order === "old") list.insertBefore(early, main);
+      else list.appendChild(early);
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.pathSort === order)));
+    });
+  });
+})();

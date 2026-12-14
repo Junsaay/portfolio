@@ -877,3 +877,6 @@ details p { color: var(--muted); font-size: 15px; margin: 10px 0 0; }
   .home-hero .hero-visual img { max-height: none; }
   .home-hero .stats li { background: rgba(11, 12, 15, 0.72); }
 }
+
+.path-sort { margin: -8px 0 24px; }
+.early[data-path-early] { margin: 24px 0; }
