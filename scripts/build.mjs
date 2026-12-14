@@ -174,7 +174,7 @@ function findItem(youtube) {
 function contactSection() {
   return `<section class="section" id="contact">
     <div class="wrap">
-      ${sectionHead("Contact", "연락", "")}
+      ${sectionHead("Contact", "함께 일하기", "메일이 가장 빠릅니다. 이력서는 한 장으로 정리해 두었습니다.")}
       <div class="contact-grid">
         <div class="contact-card">
           <span>E-MAIL</span>
