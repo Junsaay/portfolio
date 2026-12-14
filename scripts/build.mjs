@@ -518,10 +518,9 @@ ${nav("resume.html")}
     ${r.awards.map((a) => `<li class="rs-row"><div class="rs-when"><b>${esc(a.year)}</b></div><div class="rs-what"><h3>${esc(a.name)}</h3></div></li>`).join("")}
   </ol>
 
-  <h2>자격 · 도구</h2>
+  <h2>도구 · 자격</h2>
   <div class="rs-tags">
-    ${r.certs.map((c) => `<span class="tool is-cert">${esc(c)}</span>`).join("")}
-    ${r.tools.map((t) => `<span class="tool">${esc(t)}</span>`).join("")}
+    ${r.tools.map((t) => `<span class="tool${r.toolsHighlight.includes(t) ? " is-cert" : ""}">${esc(t)}</span>`).join("")}
   </div>
 </main>
 ${footer()}

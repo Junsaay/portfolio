@@ -2126,14 +2126,19 @@
       "MOS (Microsoft)"
     ],
     "tools": [
+      "드론",
+      "vMix",
       "Premiere Pro",
       "After Effects",
       "Photoshop",
       "Final Cut Pro",
       "Apple Motion",
-      "vMix",
-      "DSLR·짐벌",
-      "드론"
+      "DSLR·짐벌 촬영",
+      "MOS (Microsoft)"
+    ],
+    "toolsHighlight": [
+      "드론",
+      "vMix"
     ]
   },
   "about": {
