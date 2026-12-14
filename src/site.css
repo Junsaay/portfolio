@@ -844,11 +844,10 @@ dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 /* About */
 .about-hero { padding: 56px 0 40px; }
 .about-hero h1 {
-  font-size: clamp(30px, 4.4vw, 54px);
-  line-height: 1.25;
+  font-size: clamp(32px, 5vw, 60px);
+  line-height: 1.2;
   letter-spacing: -0.04em;
-  max-width: 16em;
-  margin: 14px 0 12px;
+  margin: 14px 0 16px;
 }
 .principles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .principle {

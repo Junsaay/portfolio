@@ -404,10 +404,9 @@ function aboutPage() {
 
   const body = `  <section class="wrap about-hero page-top" id="about">
     <div class="kicker">About</div>
-    <h1>“${esc(site.hero.quote)}”</h1>
-    <p class="lede">${esc(site.hero.quoteNote)}</p>
+    <h1>“${site.about.quote.map(esc).join("<br>")}”</h1>
+    <p class="lede">${esc(site.about.note)}</p>
     <div class="hero-actions">
-      <button class="btn btn-ghost" type="button" data-type="youtube" data-youtube="${esc(site.profile.introVideo.youtube)}" data-availability="${esc(site.profile.introVideo.availability)}" data-heading="${esc(site.profile.introVideo.heading)}" data-detail="" data-caption="브랜딩 인트로 영상입니다.">▶ Branding Intro</button>
       <a class="btn btn-ghost" href="resume.html">한 장 이력서</a>
     </div>
   </section>
